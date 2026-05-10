@@ -1,0 +1,371 @@
+/* ========================================
+   REWRITE LABS - CUPERTINO CYBER THEME
+   The "Apple" Refactor
+   ======================================== */
+
+:root {
+  --bg-primary: #000000; /* Pure black for OLED depth */
+  --bg-secondary: #0a0a0a;
+  --bg-card: #161617; /* Apple's specific dark card grey */
+  --bg-overlay: rgba(255, 255, 255, 0.04);
+  
+  --text-primary: #f5f5f7; /* Off-white to reduce eye strain */
+  --text-secondary: #86868b; /* Apple's standard secondary text color */
+  --text-muted: #424245;
+  
+  --brand-primary: #39FF14;
+  --brand-glow: rgba(57, 255, 20, 0.15);
+  
+  /* Apple's signature curves */
+  --radius-main: 12px;
+  --easing: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Sans-serif for the "Premium" look, Mono only for code/accents */
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.47059;
+  letter-spacing: -0.022em;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========================================
+   NAVBAR (Apple Glass Style)
+   ======================================== */
+
+.dark-header {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 0.5px solid var(--text-muted); /* Ultra-thin border */
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 52px; /* Apple standard slim nav */
+  z-index: 100;
+}
+
+.dark-header-content {
+  max-width: 1100px; /* Limits how far the logo/nav can spread */
+  margin: 0 auto;    /* Centers the entire block */
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;   /* Adds healthy 'breathing room' on the sides */
+  height: 80px;
+}
+
+.dark-logo {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.dark-nav-link {
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 400;
+  transition: color 0.2s var(--easing);
+}
+
+.dark-nav-link:hover {
+  color: var(--text-primary);
+}
+
+/* ========================================
+   BUTTONS (High-End Tactile)
+   ======================================== */
+
+.btn-primary, .btn-secondary {
+  white-space: nowrap;     /* Prevents text from wrapping inside the button */
+  width: auto;             /* Let the content define the width */
+  min-width: 180px;        /* But keep them substantial */
+  border-radius: 980px;    /* The perfect Apple curve */
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: scale(1.02);
+  box-shadow: 0 0 15px var(--brand-glow);
+}
+
+/* ========================================
+   HERO SECTION (Large & Breathable)
+   ======================================== */
+
+.hero-section {
+  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-height: 80vh;
+}
+
+.terminal-prefix {
+  font-family: 'JetBrains Mono', monospace; /* Brand identity stays mono */
+  font-size: 17px;
+  color: var(--brand-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-family: -apple-system, system-ui, sans-serif; /* Cleaner than Mono for headings */
+  font-size: 72px;
+  letter-spacing: -0.03em; /* Tight letter spacing is an Apple signature */
+  margin-bottom: 24px;
+}
+
+.hero-subtitle {
+  font-size: 24px;
+  max-width: 600px;
+  color: var(--text-secondary);
+  margin-bottom: 30px;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers every line of text */
+  text-align: center;
+}
+
+.hero-buttons {
+  display: flex;           /* Force buttons into a row */
+  flex-direction: row;     /* Horizontal alignment */
+  justify-content: center; /* Center them under the text */
+  align-items: center;
+  gap: 16px;              /* Standard Apple spacing */
+  margin-top: 42px;        /* Massive breathing room */
+  width: 100%;
+}
+
+/* ========================================
+   CARDS (The Bento Box)
+   ======================================== */
+
+.bug-card {
+  background: var(--bg-card);
+  border-radius: var(--radius-main);
+  border: 1px solid transparent;
+  padding: 30px;
+  transition: border-color 0.4s var(--easing);
+}
+
+.bug-card:hover {
+  border-color: var(--text-muted);
+}
+
+.bug-title {
+  font-size: 21px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* ========================================
+   REFINED BENTO GRID
+   ======================================== */
+
+.value-proposition {
+  padding: 100px 0;
+  background: var(--bg-primary);
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.bento-card {
+  background: var(--bg-card);
+  padding: 32px;
+  border-radius: 22px; /* Apple's squircle radius */
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 280px;
+}
+
+.card-header {
+  margin-bottom: 20px;
+}
+
+/* Badges for that "System Component" look */
+.badge, .badge-outline, .badge-risk {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.badge { background: var(--brand-primary); color: #000; }
+.badge-outline { border: 1px solid var(--text-muted); color: var(--text-secondary); }
+.badge-risk { background: #ff3b30; color: #ffff; } /* Apple System Red */
+
+.bento-card h3 {
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--text-primary);
+  letter-spacing: -0.01em;
+}
+
+.bento-card p {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.feature-highlight {
+  border: 1px solid var(--brand-primary);
+  background: linear-gradient(145deg, #161617 0%, #0a0a0a 100%);
+}
+
+.value-footer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.subtle-text {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+@media (max-width: 1024px) {
+  .bento-grid { grid-template-columns: 1fr; }
+}
+
+/* ========================================
+   FIXED: CENTERED VALUE PROPOSITION
+   ======================================== */
+
+.value-proposition .section-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers the flex children (prefix and title) */
+  text-align: center;    /* Centers the actual text lines */
+}
+
+.value-proposition .terminal-prefix {
+  margin-bottom: 16px;
+  justify-content: center; /* If it's a flex item */
+}
+
+.value-proposition .section-title {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 800px; /* Prevents the title from getting too wide */
+  margin-bottom: 80px; /* Space before the bento grid starts */
+}
+
+/* ========================================
+   HUMAN-CENTRIC COMPARISON GRID
+   ======================================== */
+
+.comparison-section {
+  padding: 120px 0;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--text-muted);
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1px; 
+  background: var(--text-muted); /* Thin divider line color */
+  border: 1px solid var(--text-muted);
+  border-radius: 28px;
+  overflow: hidden;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.comparison-header {
+  background: var(--bg-card);
+  padding: 24px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.comparison-header.accent {
+  color: var(--brand-primary);
+  background: #1c1c1e; /* Slightly lighter Apple grey for the "new" side */
+}
+
+.comparison-cell {
+  background: var(--bg-primary);
+  padding: 40px;
+  font-size: 17px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.comparison-cell.accent {
+  background: #1c1c1e;
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+  .comparison-cell {
+    padding: 30px 20px;
+  }
+}
+
+/* ========================================
+   FIXED: CENTERED COMPARISON HEADING
+   ======================================== */
+
+.comparison-section .section-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;    /* Centers the prefix and heading horizontally */
+  text-align: center;       /* Centers the text lines within the heading */
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.comparison-section .section-title {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 60px;    /* Space before the grid starts */
+  max-width: 800px;       /* Keeps the heading from stretching too wide */
+}
+
+.comparison-section .terminal-prefix {
+  margin-bottom: 16px;
+  display: block;         /* Ensures it sits on its own line for centering */
+}

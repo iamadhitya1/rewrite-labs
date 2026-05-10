@@ -1,0 +1,209 @@
+import React, { useState } from 'react';
+import { Menu, X, AlertTriangle, BatteryLow, ShieldAlert, ExternalLink, Linkedin } from 'lucide-react';
+
+const Home = () => {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  const bugs = [
+    {
+      icon: AlertTriangle,
+      title: 'Tutorial Hell',
+      description: 'Stuck watching, never building.'
+    },
+    {
+      icon: BatteryLow,
+      title: 'Burnout',
+      description: 'Running on empty due to bad processes.'
+    },
+    {
+      icon: ShieldAlert,
+      title: 'Perfectionism',
+      description: 'The fear that stops deployment.'
+    }
+  ];
+
+  return (
+    <div className="dark-page">
+      {/* Navbar */}
+      <nav className="dark-header">
+        <div className="dark-header-content">
+          <div className="dark-logo">Rewrite Labs</div>
+          
+          {/* Desktop Navigation */}
+          <div className="dark-nav">
+            <a href="#manifesto" className="dark-nav-link">Manifesto</a>
+            <a href="#manual" className="dark-nav-link">The Manual</a>
+            <a href="#newsletter" className="dark-nav-link">Newsletter</a>
+            <button 
+              onClick={() => window.open('https://topmate.io/m_adhitya/1868094', '_blank')}
+              className="btn-primary"
+            >
+              Get The Rewrite
+              <ExternalLink size={18} />
+            </button>
+          </div>
+
+          {/* Mobile Menu Button */}
+          <button 
+            className="mobile-menu-btn"
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+          >
+            {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
+        </div>
+
+        {/* Mobile Menu */}
+        {mobileMenuOpen && (
+          <div className="mobile-menu">
+            <a href="#manifesto" className="mobile-menu-link" onClick={() => setMobileMenuOpen(false)}>Manifesto</a>
+            <a href="#manual" className="mobile-menu-link" onClick={() => setMobileMenuOpen(false)}>The Manual</a>
+            <a href="#newsletter" className="mobile-menu-link" onClick={() => setMobileMenuOpen(false)}>Newsletter</a>
+            <button 
+              onClick={() => window.open('https://topmate.io/m_adhitya/1868094', '_blank')}
+              className="btn-primary w-full"
+            >
+              Get The Rewrite
+              <ExternalLink size={18} />
+            </button>
+          </div>
+        )}
+      </nav>
+
+      {/* Hero Section */}
+      <section className="hero-section">
+        <div className="hero-content">
+          <div className="terminal-prefix">&gt;_</div>
+          <h1 className="hero-title">
+            Engineering the Human Operating System.
+          </h1>
+          <p className="hero-subtitle">
+            The factory model of education is broken. We debug the source code of the engineering career. 
+            <span className="text-accent"> Stop consuming. Start shipping.</span>
+          </p>
+          <div className="hero-buttons">
+            <button 
+              onClick={() => window.open('https://topmate.io/m_adhitya/1868094', '_blank')}
+              className="btn-primary btn-large"
+            >
+              Download the Manual (v1.0)
+              <ExternalLink size={20} />
+            </button>
+            <button 
+              onClick={() => document.getElementById('manifesto')?.scrollIntoView({ behavior: 'smooth' })}
+              className="btn-secondary btn-large"
+            >
+              Read the Manifesto
+            </button>
+          </div>
+        </div>
+      </section>
+
+      {/* System Errors Section */}
+      <section className="errors-section" id="manifesto">
+        <div className="section-container">
+          <div className="section-header">
+            <div className="terminal-prefix small">&gt;_</div>
+            <h2 className="section-title">System Errors Detected</h2>
+          </div>
+          
+          <div className="bugs-grid">
+            {bugs.map((bug, index) => {
+              const Icon = bug.icon;
+              return (
+                <div key={index} className="bug-card">
+                  <div className="bug-icon-wrapper">
+                    <Icon size={32} className="bug-icon" />
+                  </div>
+                  <h3 className="bug-title">{bug.title}</h3>
+                  <p className="bug-description">{bug.description}</p>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
+      {/* The Book Section */}
+      <section className="book-section" id="manual">
+        <div className="book-container">
+          <div className="book-content">
+            <div className="terminal-prefix small">&gt;_</div>
+            <h2 className="book-title">The Patch: 'The Rewrite'</h2>
+            <p className="book-description">
+              A 70-page manual featuring 12 case studies of engineers who escaped the script. 
+              Written by M. Adhitya.
+            </p>
+            <ul className="book-features">
+              <li className="book-feature">
+                <span className="feature-bullet">●</span>
+                12 real engineering transformation stories
+              </li>
+              <li className="book-feature">
+                <span className="feature-bullet">●</span>
+                Actionable frameworks, not generic advice
+              </li>
+              <li className="book-feature">
+                <span className="feature-bullet">●</span>
+                70 pages of concentrated insight
+              </li>
+            </ul>
+            <button 
+              onClick={() => window.open('https://topmate.io/m_adhitya/1868094', '_blank')}
+              className="btn-primary btn-large"
+            >
+              Get The Rewrite version 1.0 here
+              <ExternalLink size={20} />
+            </button>
+          </div>
+          
+          <div className="book-image-wrapper">
+            <div className="book-glow"></div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_254b1444-d0b6-48a8-b887-8c886b299ed3/artifacts/y7djocrd_cover_book.png"
+              alt="The Rewrite Book Cover"
+              className="book-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Newsletter Section */}
+      <section className="newsletter-section" id="newsletter">
+        <div className="newsletter-container">
+          <div className="terminal-prefix small">&gt;_</div>
+          <h2 className="newsletter-title">Join the Network</h2>
+          <p className="newsletter-description">
+            Join 2,000+ engineers reading <span className="text-accent">'Code and Context'</span> weekly.
+          </p>
+          <button 
+            onClick={() => window.open('https://www.linkedin.com/newsletters/7409533765632421888/', '_blank')}
+            className="btn-primary btn-large"
+          >
+            Subscribe on LinkedIn
+            <ExternalLink size={20} />
+          </button>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="dark-footer">
+        <div className="footer-content">
+          <p className="footer-text">© 2026 Rewrite Labs. All Systems Nominal.</p>
+          <div className="footer-links">
+            <a 
+              href="https://www.linkedin.com/in/loveadhitya/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="footer-link"
+            >
+              <Linkedin size={20} />
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default Home;
