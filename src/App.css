@@ -1390,3 +1390,288 @@ body {
   .hero-trust-bar       { justify-content: flex-start; }
 }
 
+/* ════════════════════════════════════════════════
+   BLOG SYSTEM
+   ════════════════════════════════════════════════ */
+
+/* ── Page title / subtitle (shared across Blog + sub-pages) ── */
+.dark-page-title {
+  font-size: clamp(36px, 5.5vw, 64px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  margin: 12px 0 20px;
+  line-height: 1.08;
+}
+.dark-page-subtitle {
+  font-size: 17px;
+  color: var(--text-secondary);
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+/* ── Blog index kicker ── */
+.blog-index-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+  margin-bottom: 8px;
+}
+
+/* ── Blog grid section ── */
+.blog-grid-section {
+  padding: 72px 0 100px;
+}
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  background: var(--border-subtle);
+  border: 1px solid var(--border-subtle);
+}
+
+/* ── Blog card ── */
+.blog-card {
+  background: var(--bg-primary);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: background 0.2s ease;
+}
+.blog-card:hover {
+  background: var(--bg-card);
+}
+.blog-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.blog-category-tag {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #000;
+  background: var(--brand-primary);
+  padding: 3px 9px;
+  flex-shrink: 0;
+}
+.blog-read-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.blog-card-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  flex: 1;
+}
+.blog-card-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+.blog-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 4px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+}
+.blog-card-date {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+.blog-card-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+  text-decoration: none;
+  transition: opacity 0.15s;
+}
+.blog-card-read:hover { opacity: 0.7; }
+
+/* ── Blog post page wrapper ── */
+.blog-post-page {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  min-height: 100vh;
+}
+
+/* ── Back link ── */
+.blog-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  margin-bottom: 40px;
+  transition: color 0.2s;
+}
+.blog-back-link:hover { color: var(--brand-primary); }
+
+/* ── Post header ── */
+.blog-post-header {
+  max-width: 760px;
+  margin-bottom: 60px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.blog-post-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.blog-post-title {
+  font-size: clamp(28px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: var(--text-primary);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+.blog-post-intro {
+  font-size: 17px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 680px;
+  margin-bottom: 24px;
+}
+.blog-post-byline {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.blog-post-author {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* ── Article body typography ── */
+.article-body {
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.article-p {
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.85;
+  margin-bottom: 20px;
+}
+.article-h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  margin-top: 48px;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+.article-h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 28px;
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+.article-ul {
+  padding-left: 0;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+.article-li {
+  font-size: 15px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  padding-left: 20px;
+  position: relative;
+}
+.article-li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--brand-primary);
+  font-weight: 700;
+}
+
+/* ── Article end CTA box ── */
+.article-cta-box {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--brand-primary);
+  padding: 36px 40px;
+  margin-top: 56px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.article-cta-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--brand-primary);
+}
+.article-cta-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+.article-cta-desc {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  max-width: 520px;
+}
+
+/* ── Post footer ── */
+.blog-post-footer {
+  max-width: 720px;
+  margin-top: 72px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* ── Responsive: blog ── */
+@media (max-width: 1024px) {
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .blog-grid { grid-template-columns: 1fr; }
+  .blog-post-page { padding-top: 100px; padding-bottom: 72px; }
+  .blog-post-title { font-size: 28px; }
+  .blog-post-intro { font-size: 15px; }
+  .article-h2 { font-size: 19px; margin-top: 36px; }
+  .article-cta-box { padding: 24px 20px; }
+  .blog-post-meta-row { gap: 8px; }
+}
+

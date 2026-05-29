@@ -43,6 +43,7 @@ export default function Footer() {
         {/* Company */}
         <div className="footer-col">
           <p className="footer-col-title">Rewrite Labs</p>
+          <Link to="/blog"      className="footer-link">Blog</Link>
           <Link to="/manifesto" className="footer-link">Manifesto</Link>
           <Link to="/about"     className="footer-link">About</Link>
           <Link to="/legal"     className="footer-link">Legal</Link>

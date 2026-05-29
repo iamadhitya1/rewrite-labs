@@ -57,22 +57,29 @@ rewrite-labs/
 │   │   ├── Footer.jsx        # Dynamic — auto-populates from products.js
 │   │   └── SEO.jsx           # Per-page meta tags, Open Graph, JSON-LD
 │   ├── data/
-│   │   └── products.js       # Single source of truth for all 6 tools
+│   │   ├── products.js       # Single source of truth for all 6 tools
+│   │   └── blog.js           # Blog post metadata (slug, title, date, category)
+│   ├── content/
+│   │   └── posts/            # 8 fully-written SEO article components
 │   ├── pages/
 │   │   ├── Home.jsx          # Landing page with problems strip + tool grid
 │   │   ├── Tools.jsx         # Full tool breakdown page
 │   │   ├── Manifesto.jsx     # Philosophy page
 │   │   ├── About.jsx         # Founder + press recognition
-│   │   └── Legal.jsx         # Privacy · Terms · Refund · Contact
+│   │   ├── Legal.jsx         # Privacy · Terms · Refund · Contact
+│   │   ├── Blog.jsx          # Blog index — auto-populates from blog.js
+│   │   └── BlogPost.jsx      # Individual post renderer with per-post SEO
 │   ├── App.jsx               # Router + layout shell
 │   └── App.css               # Full design system (dark, terminal aesthetic)
 ├── public/
-│   ├── sitemap.xml           # All 5 routes with priorities
+│   ├── sitemap.xml           # 14 routes: 5 pages + blog index + 8 posts
 │   └── robots.txt
 └── vercel.json               # SPA rewrite rules for React Router
 ```
 
-> **Adding a new tool is one step:** add one object to `src/data/products.js`. The Footer, Home grid, and Tools page all update automatically.
+> **Adding a new tool is one step:** add one object to `src/data/products.js`. Footer, Home grid, and Tools page all update automatically.
+
+> **Adding a new blog post:** add metadata to `src/data/blog.js`, create the article component in `src/content/posts/<slug>.jsx`, and register it in `BlogPost.jsx`.
 
 ---
 

@@ -4,6 +4,7 @@ import { Menu, X, ExternalLink } from 'lucide-react';
 
 const NAV_LINKS = [
   { to: '/tools',      label: 'Tools' },
+  { to: '/blog',       label: 'Blog' },
   { to: '/manifesto',  label: 'Manifesto' },
   { to: '/about',      label: 'About' },
   { to: '/legal',      label: 'Legal' },
