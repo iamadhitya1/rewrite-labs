@@ -1,0 +1,103 @@
+// ─────────────────────────────────────────────────────────────
+//  REWRITE LABS — Product Catalog
+//  Add new products here. Everything else updates automatically.
+// ─────────────────────────────────────────────────────────────
+
+export const PRODUCTS = [
+  {
+    id: 'unclause',
+    name: 'Unclause',
+    tag: 'Legal AI',
+    tagline: "Understand what you're signing before you sign it.",
+    problem: "You sign contracts without reading them — and hope for the best.",
+    features: [
+      'Plain English summary of any contract or agreement',
+      'Risky clause detection — flagged HIGH, MEDIUM, or LOW',
+      'Free: 2 clauses shown + 2 Q&As · Pro: all clauses + unlimited Q&A',
+    ],
+    url: 'https://unclause-rwl.vercel.app/',
+    tier: 'freemium',
+    proPrice: '₹199/mo',
+    status: 'live',
+  },
+  {
+    id: 'tonefix',
+    name: 'ToneFix',
+    tag: 'Writing AI',
+    tagline: 'Fix your tone before you hit send.',
+    problem: "You write professionally — but your tone always lands slightly wrong.",
+    features: [
+      'Detects 6 tone problems: passive-aggressive, rude, unclear, and more',
+      'Full rewrites with audience-aware suggestions on Pro (boss, client, HR…)',
+      'Free: 1,000 characters · Pro: 8,000 characters',
+    ],
+    url: 'https://tonefix-rwl.vercel.app/',
+    tier: 'freemium',
+    proPrice: '₹199/mo',
+    status: 'live',
+  },
+  {
+    id: 'focusvision',
+    name: 'FocusVision',
+    tag: 'Productivity AI',
+    tagline: 'Real-time distraction detection so you actually ship.',
+    problem: "You have the ideas. You just can't focus long enough to ship them.",
+    features: [
+      'Webcam-based detection of phone, food, TV, and visitors in real time',
+      'Session goals, focus score, distraction breakdown, and best-streak tracking',
+      'Free: 25 min/day · Pro: unlimited sessions + Ghost Mode + 90-day history',
+    ],
+    url: 'https://focusvision-rwl.vercel.app/',
+    tier: 'freemium',
+    proPrice: '₹199/mo',
+    status: 'live',
+  },
+  {
+    id: 'lectura',
+    name: 'Lectura.AI',
+    tag: 'Learning AI',
+    tagline: 'Read less. Retain more.',
+    problem: "You read a lot but retain almost nothing.",
+    features: [
+      'Live lecture transcription with AI-structured notes in your browser',
+      'Upload PDFs or DOCX — summaries, Q&A chat, flashcards, and quizzes',
+      'Free: limited analyses · Pro: unlimited everything + audio upload + Markdown export',
+    ],
+    url: 'https://lectura-rwl.vercel.app/',
+    tier: 'freemium',
+    proPrice: '₹199/mo',
+    status: 'live',
+  },
+  {
+    id: 'datapulse',
+    name: 'DataPulse',
+    tag: 'Data Analytics',
+    tagline: 'Upload data. Get answers.',
+    problem: "You have the data. You just can't make sense of it fast.",
+    features: [
+      'Upload CSV or Excel — charts and key metrics in seconds',
+      'AI-powered plain-English insights and follow-up Q&A on Pro',
+      'Free: 1,000 rows · Pro: unlimited rows + all chart types + AI insights',
+    ],
+    url: 'https://datapulse-rwl.vercel.app/',
+    tier: 'freemium',
+    proPrice: '₹199/mo',
+    status: 'live',
+  },
+  {
+    id: 'rewriteos',
+    name: 'Rewrite OS',
+    tag: 'Life OS',
+    tagline: 'Stop being scattered. Start operating with intention.',
+    problem: "Your habits, goals, and systems are scattered everywhere.",
+    features: [
+      'Personal operating system for engineers and builders',
+      'Structured frameworks for goals, habits, and career trajectory',
+      'Completely free — built on the same philosophy that runs this lab',
+    ],
+    url: 'https://rewriteos-rwl.vercel.app/',
+    tier: 'free',
+    proPrice: null,
+    status: 'live',
+  },
+];

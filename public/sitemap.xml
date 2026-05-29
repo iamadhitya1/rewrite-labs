@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home — highest priority, updated frequently -->
+  <url>
+    <loc>https://rewritelabs.vercel.app/</loc>
+    <lastmod>2025-05-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Tools — primary keyword landing page -->
+  <url>
+    <loc>https://rewritelabs.vercel.app/tools</loc>
+    <lastmod>2025-05-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Manifesto — brand + philosophy content -->
+  <url>
+    <loc>https://rewritelabs.vercel.app/manifesto</loc>
+    <lastmod>2025-05-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- About — founder credibility + brand searches -->
+  <url>
+    <loc>https://rewritelabs.vercel.app/about</loc>
+    <lastmod>2025-05-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Legal — low priority but should be indexed -->
+  <url>
+    <loc>https://rewritelabs.vercel.app/legal</loc>
+    <lastmod>2025-05-28</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

@@ -1,0 +1,208 @@
+import { motion } from 'framer-motion';
+import { Linkedin, Code, Cpu, ExternalLink } from 'lucide-react';
+import SEO from '../components/SEO';
+
+const ABOUT_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  'url': 'https://rewritelabs.vercel.app/about',
+  'mainEntity': {
+    '@type': 'Person',
+    'name': 'M. Adhitya',
+    'jobTitle': 'AI Engineer, Published Author & Solo Founder',
+    'description': 'CS Engineer specializing in Autonomous Systems and Generative AI. Solo founder of Rewrite Labs. Built 6 live AI tools. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
+    'url': 'https://rewritelabs.vercel.app/about',
+    'sameAs': ['https://www.linkedin.com/in/loveadhitya/'],
+    'worksFor': {
+      '@type': 'Organization',
+      'name': 'Rewrite Labs',
+      'url': 'https://rewritelabs.vercel.app',
+    },
+    'knowsAbout': [
+      'Generative AI', 'Autonomous Systems', 'React', 'Node.js',
+      'AI Product Development', 'SaaS', 'Razorpay', 'Clerk Authentication',
+    ],
+    'award': 'Featured in BeerBiceps SkillHouse — Creators who explain AI in easy language',
+  },
+};
+
+const fadeUp = {
+  hidden:  { opacity: 0, y: 32 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } },
+};
+
+const stagger = {
+  hidden:  {},
+  visible: { transition: { staggerChildren: 0.08 } },
+};
+
+const cardIn = {
+  hidden:  { opacity: 0, y: 20 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.45 } },
+};
+
+export default function About() {
+  return (
+    <div className="dark-page">
+
+      <SEO
+        title="About M. Adhitya — Solo Founder of Rewrite Labs"
+        description="M. Adhitya — AI engineer, published author, solo founder. Built 6 live AI tools, reached 3,000+ engineers, bootstrapped from scratch. Featured in BeerBiceps SkillHouse."
+        path="/about"
+        jsonLd={ABOUT_JSON_LD}
+      />
+
+      {/* ── PAGE HEADER ── */}
+      <section className="page-header-section">
+        <div className="section-container">
+          <div className="terminal-prefix small">// THE FOUNDER</div>
+          <h1 className="page-hero-title">About</h1>
+          <p className="page-hero-subtitle">
+            One engineer. One lab. Six tools and counting.
+          </p>
+        </div>
+      </section>
+
+      {/* ── FOUNDER ── */}
+      <motion.section
+        className="founder-section"
+        style={{ borderTop: 'none' }}
+        initial="hidden"
+        animate="visible"
+        variants={fadeUp}
+      >
+        <div className="founder-container">
+
+          {/* Text */}
+          <div className="founder-content">
+            <div className="terminal-prefix small">// M. ADHITYA</div>
+            <h2 className="section-title">M. Adhitya</h2>
+            <div className="founder-tags">
+              {['CS Engineer', 'AI Researcher', 'Published Author', 'Solo Founder'].map((tag) => (
+                <span key={tag} className="founder-tag">{tag}</span>
+              ))}
+            </div>
+
+            <p className="founder-bio">
+              I build AI tools that solve problems I've lived — not tools built for a pitch deck.
+              Specializing in Autonomous Systems and Generative AI, I shipped 6 live products solo,
+              wrote a book that reached 3,000+ engineers, and built this lab from scratch with
+              no funding and no team.
+            </p>
+
+            <p className="founder-sub-bio">
+              Every tool at Rewrite Labs has a free tier because I believe the best way to build trust
+              is to be genuinely useful first. No paywalls blocking your first step — just tools that work.
+            </p>
+
+            <div className="founder-badges">
+              <div className="badge"><Code size={13} /> AI Engineer</div>
+              <div className="badge"><Cpu size={13} /> Microsoft Certified</div>
+            </div>
+
+            <div className="founder-stats">
+              <div className="founder-stat">
+                <span className="founder-stat-num">6</span>
+                <span className="founder-stat-label">Tools Live</span>
+              </div>
+              <div className="founder-stat">
+                <span className="founder-stat-num">3K+</span>
+                <span className="founder-stat-label">Engineers Reached</span>
+              </div>
+              <div className="founder-stat">
+                <span className="founder-stat-num">1</span>
+                <span className="founder-stat-label">Person. No VC.</span>
+              </div>
+            </div>
+
+            <a
+              href="https://www.linkedin.com/in/loveadhitya/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary founder-linkedin"
+            >
+              <Linkedin size={16} /> Connect on LinkedIn
+            </a>
+          </div>
+
+          {/* Photo */}
+          <div className="founder-image-wrapper">
+            <div className="founder-card">
+              <img src="/founder.png" alt="M. Adhitya" className="founder-img" />
+              <div className="corner-tl" />
+              <div className="corner-br" />
+            </div>
+          </div>
+
+        </div>
+      </motion.section>
+
+      {/* ── RECOGNITION ── */}
+      <motion.section
+        className="recognition-section"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={fadeUp}
+      >
+        <div className="section-container">
+          <div className="section-header">
+            <div className="terminal-prefix small">// PRESS & RECOGNITION</div>
+            <h2 className="section-title">Featured In</h2>
+          </div>
+          <div className="recognition-grid">
+            <motion.div className="recognition-card" variants={cardIn} whileHover={{ scale: 1.02 }}>
+              <p className="recognition-source">BeerBiceps SkillHouse</p>
+              <blockquote className="recognition-quote">
+                "M Adhitya simplifies complex AI topics and shares their human impact with a wide audience."
+              </blockquote>
+              <div className="recognition-meta">
+                <span className="recognition-date">September 2025</span>
+                <a
+                  href="https://www.beerbicepsskillhouse.in/post/creators-who-explain-ai-in-easy-language"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="recognition-link"
+                >
+                  Read the feature <ExternalLink size={13} />
+                </a>
+              </div>
+            </motion.div>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* ── BOOK CALLOUT ── */}
+      <motion.section
+        className="book-callout"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={fadeUp}
+      >
+        <div className="book-callout-inner">
+          <img
+            src="https://customer-assets.emergentagent.com/job_254b1444-d0b6-48a8-b887-8c886b299ed3/artifacts/y7djocrd_cover_book.png"
+            alt="The Rewrite — by M. Adhitya"
+            className="book-callout-img"
+          />
+          <div className="book-callout-text">
+            <p className="terminal-prefix small">// THE BOOK</p>
+            <h3 className="book-callout-title">The Rewrite — v1.0</h3>
+            <p className="book-callout-desc">
+              A 70-page manual with 12 real stories of engineers who broke free from the default path.
+              Written by M. Adhitya. The book that started the lab.
+            </p>
+            <button
+              onClick={() => window.open('https://topmate.io/m_adhitya/1868094', '_blank')}
+              className="btn-secondary"
+            >
+              Get the Book <ExternalLink size={16} />
+            </button>
+          </div>
+        </div>
+      </motion.section>
+
+    </div>
+  );
+}

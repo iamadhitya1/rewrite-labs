@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /api/
 
-Sitemap: https://rewrite-labs.vercel.app/sitemap.xml
+# Sitemap
+Sitemap: https://rewritelabs.vercel.app/sitemap.xml
