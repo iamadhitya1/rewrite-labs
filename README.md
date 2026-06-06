@@ -4,7 +4,7 @@
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-rewritelabs.vercel.app-39FF14?style=for-the-badge)](https://rewritelabs.vercel.app)
 [![Built by M. Adhitya](https://img.shields.io/badge/Built%20by-M.%20Adhitya-0a0a0a?style=for-the-badge)](https://www.linkedin.com/in/loveadhitya/)
-[![6 Tools Live](https://img.shields.io/badge/Tools-6%20Live-39FF14?style=for-the-badge)]()
+[![8 Tools Live](https://img.shields.io/badge/Tools-8%20Live-39FF14?style=for-the-badge)]()
 [![100% Bootstrapped](https://img.shields.io/badge/Funding-Bootstrapped-0a0a0a?style=for-the-badge)]()
 
 ---
@@ -17,16 +17,18 @@ Rewrite Labs is an AI tool studio for engineers and builders. Every tool is buil
 
 ---
 
-## The Six Tools
+## The Eight Tools
 
 | Tool | Problem It Solves | Tier |
 |---|---|---|
-| [**Unclause**](https://unclause-rwl.vercel.app) | You sign contracts without understanding them | Free + Pro |
-| [**ToneFix**](https://tonefix-rwl.vercel.app) | Your messages land wrong and cost you opportunities | Free + Pro |
-| [**FocusVision**](https://focusvision-rwl.vercel.app) | You can't focus long enough to ship | Free + Pro |
-| [**Lectura.AI**](https://lectura-rwl.vercel.app) | You read a lot but retain almost nothing | Free + Pro |
-| [**DataPulse**](https://datapulse-rwl.vercel.app) | Your data won't tell you what it means fast enough | Free + Pro |
+| [**Unclause**](https://unclause-rwl.vercel.app) | You sign contracts without understanding them | Free + Pro ₹199/mo |
+| [**ToneFix**](https://tonefix-rwl.vercel.app) | Your messages land wrong and cost you opportunities | Free + Pro ₹199/mo |
+| [**FocusVision**](https://focusvision-rwl.vercel.app) | You can't focus long enough to ship | Free + Pro ₹199/mo |
+| [**Lectura.AI**](https://lectura-rwl.vercel.app) | You read a lot but retain almost nothing | Free + Pro ₹199/mo |
+| [**DataPulse**](https://datapulse-rwl.vercel.app) | Your data won't tell you what it means fast enough | Free + Pro ₹199/mo |
 | [**Rewrite OS**](https://rewriteos-rwl.vercel.app) | Your goals are scattered and never execute | Free |
+| [**Sage**](https://sage-rwl.vercel.app) | Logging meals feels like a second job | Free + Pro ₹399/mo |
+| [**Nura**](https://meetnura.vercel.app) | You need someone to talk to but access is expensive | Free + Pro ₹399/mo |
 
 ---
 
@@ -38,12 +40,30 @@ The main website is a React + Vite SPA deployed on Vercel.
 |---|---|
 | Framework | React 19 + Vite 7 |
 | Routing | React Router v7 |
-| Animations | Framer Motion |
+| Animations | Framer Motion v12 |
 | SEO | react-helmet-async (per-page meta + JSON-LD) |
 | Icons | Lucide React |
+| Backend | Firebase |
 | Deployment | Vercel |
 
 Each individual tool is a separate Vercel project with its own serverless API routes.
+
+---
+
+## Design & Animation System
+
+The site uses a custom cinematic animation layer built on top of Framer Motion:
+
+| Feature | Implementation |
+|---|---|
+| **Cursor spotlight** | Fixed radial gradient overlay that follows mouse via `requestAnimationFrame` |
+| **Glassmorphism cards** | `backdrop-filter: blur(14px)` + neon green border glow on hover |
+| **Magnetic buttons** | Spring-physics cursor pull on hero CTAs (`useMotionValue` + `useSpring`) |
+| **Title mask reveal** | `overflow:hidden` clip + `y: 110% → 0%` slide on scroll into view |
+| **Cinematic entrances** | `blur(14px) → blur(0)` + `y: 56px → 0` on all section scroll triggers |
+| **Word-by-word hero** | Staggered per-word blur-clear reveal on page load |
+| **Animated counters** | `requestAnimationFrame` count-up for stats when scrolled into view |
+| **Ambient orbs** | 3 slowly drifting radial gradient blobs behind the hero |
 
 ---
 
@@ -53,28 +73,38 @@ Each individual tool is a separate Vercel project with its own serverless API ro
 rewrite-labs/
 ├── src/
 │   ├── components/
-│   │   ├── Navbar.jsx        # React Router nav with active states
-│   │   ├── Footer.jsx        # Dynamic — auto-populates from products.js
-│   │   └── SEO.jsx           # Per-page meta tags, Open Graph, JSON-LD
+│   │   ├── Navbar.jsx            # Fixed nav with mobile menu
+│   │   ├── Footer.jsx            # Dynamic — auto-populates from products.js
+│   │   ├── SEO.jsx               # Per-page meta tags, Open Graph, JSON-LD
+│   │   ├── CursorSpotlight.jsx   # Apple-style ambient cursor glow
+│   │   ├── MagneticButton.jsx    # Spring-physics magnetic pull on hover
+│   │   └── RevealText.jsx        # Keynote-style mask reveal for headings
 │   ├── data/
-│   │   ├── products.js       # Single source of truth for all 6 tools
-│   │   └── blog.js           # Blog post metadata (slug, title, date, category)
+│   │   ├── products.js           # Single source of truth for all 8 tools
+│   │   ├── libraries.js          # 7 open-source packages metadata
+│   │   ├── blog.js               # Blog post metadata (slug, title, date, category)
+│   │   └── changelog.js          # Changelog entries
 │   ├── content/
-│   │   └── posts/            # 8 fully-written SEO article components
+│   │   └── posts/                # 8 fully-written SEO article components
 │   ├── pages/
-│   │   ├── Home.jsx          # Landing page with problems strip + tool grid
-│   │   ├── Tools.jsx         # Full tool breakdown page
-│   │   ├── Manifesto.jsx     # Philosophy page
-│   │   ├── About.jsx         # Founder + press recognition
-│   │   ├── Legal.jsx         # Privacy · Terms · Refund · Contact
-│   │   ├── Blog.jsx          # Blog index — auto-populates from blog.js
-│   │   └── BlogPost.jsx      # Individual post renderer with per-post SEO
-│   ├── App.jsx               # Router + layout shell
-│   └── App.css               # Full design system (dark, terminal aesthetic)
+│   │   ├── Home.jsx              # Landing page — hero, problems, tools, OSS, proof
+│   │   ├── Tools.jsx             # Full tool breakdown page
+│   │   ├── OpenSource.jsx        # 7 OSS libraries page
+│   │   ├── Pricing.jsx           # Pricing comparison page
+│   │   ├── Changelog.jsx         # Product changelog
+│   │   ├── Manifesto.jsx         # Philosophy page
+│   │   ├── About.jsx             # Founder + press recognition
+│   │   ├── Legal.jsx             # Privacy · Terms · Refund · Contact
+│   │   ├── Blog.jsx              # Blog index — auto-populates from blog.js
+│   │   └── BlogPost.jsx          # Individual post renderer with per-post SEO
+│   ├── App.jsx                   # Router + layout shell + CursorSpotlight
+│   └── App.css                   # Full design system (dark, terminal, glassmorphism)
+├── scripts/
+│   └── build-vercel.mjs          # Custom deploy script (copies outside git repo)
 ├── public/
-│   ├── sitemap.xml           # 14 routes: 5 pages + blog index + 8 posts
+│   ├── sitemap.xml               # All routes for SEO
 │   └── robots.txt
-└── vercel.json               # SPA rewrite rules for React Router
+└── vercel.json                   # SPA rewrite rules + static file headers
 ```
 
 > **Adding a new tool is one step:** add one object to `src/data/products.js`. Footer, Home grid, and Tools page all update automatically.
@@ -94,6 +124,20 @@ npm run dev
 
 ---
 
+## Deploying to Vercel
+
+Vercel Hobby plan blocks deploys from inside a git repo. This project uses a custom build script that copies the output to a sibling folder outside the repo before deploying.
+
+```powershell
+npm run build:vercel
+cd ..\rewrite-labs-deploy
+vercel --prod
+```
+
+`build:vercel` runs `vite build` then copies `dist/`, `vercel.json`, and `.vercel/project.json` into `../rewrite-labs-deploy/`. No git context = no author check = clean deploy every time.
+
+---
+
 ## The Philosophy
 
 > *Talent is not the bottleneck. Tooling is.*
@@ -108,12 +152,14 @@ Every tool at Rewrite Labs was built because the founder hit the problem first �
 
 **M. Adhitya** — CS Engineer · AI Researcher · Published Author · Solo Founder
 
-- Built 6 live AI tools, solo, 100% bootstrapped
+- Built 8 live AI tools, solo, 100% bootstrapped
 - Author of *The Rewrite* — reached 3,000+ engineers
 - Microsoft Certified AI Engineer
 - Featured in BeerBiceps SkillHouse
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-M.%20Adhitya-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/loveadhitya/)
+[![Dev.to](https://img.shields.io/badge/Dev.to-iamadhitya-0A0A0A?style=flat-square&logo=devdotto)](https://dev.to/iamadhitya)
+[![Medium](https://img.shields.io/badge/Medium-m__adhitya__-12100E?style=flat-square&logo=medium)](https://medium.com/@m_adhitya_)
 [![Rewrite Labs](https://img.shields.io/badge/Site-rewritelabs.vercel.app-39FF14?style=flat-square)](https://rewritelabs.vercel.app)
 
 ---

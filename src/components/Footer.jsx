@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Linkedin } from 'lucide-react';
+import { Linkedin, Github, BookOpen, Code2 } from 'lucide-react';
 import { PRODUCTS } from '../data/products';
 
 export default function Footer() {
@@ -14,14 +14,48 @@ export default function Footer() {
           </Link>
           <p className="footer-tagline">Debug your life. Ship real work.</p>
           <p className="footer-free-note">Free to start · Pro when you're ready</p>
-          <a
-            href="https://www.linkedin.com/in/loveadhitya/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="footer-link footer-social"
-          >
-            <Linkedin size={15} /> LinkedIn
-          </a>
+          <div className="footer-socials">
+            <a
+              href="https://www.linkedin.com/in/loveadhitya/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link footer-social"
+            >
+              <Linkedin size={15} /> LinkedIn
+            </a>
+            <a
+              href="https://github.com/iamadhitya1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link footer-social"
+            >
+              <Github size={15} /> GitHub
+            </a>
+            <a
+              href="https://dev.to/iamadhitya"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link footer-social"
+            >
+              <Code2 size={15} /> Dev.to
+            </a>
+            <a
+              href="https://medium.com/@m_adhitya_"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link footer-social"
+            >
+              <BookOpen size={15} /> Medium
+            </a>
+            <a
+              href="https://buymeacoffee.com/m_adhitya_"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link footer-social footer-bmc"
+            >
+              ☕ Support
+            </a>
+          </div>
         </div>
 
         {/* Tools — driven by products.js, stays in sync automatically */}
@@ -43,10 +77,13 @@ export default function Footer() {
         {/* Company */}
         <div className="footer-col">
           <p className="footer-col-title">Rewrite Labs</p>
-          <Link to="/blog"      className="footer-link">Blog</Link>
-          <Link to="/manifesto" className="footer-link">Manifesto</Link>
-          <Link to="/about"     className="footer-link">About</Link>
-          <Link to="/legal"     className="footer-link">Legal</Link>
+          <Link to="/pricing"     className="footer-link">Pricing</Link>
+          <Link to="/open-source" className="footer-link">Open Source</Link>
+          <Link to="/changelog"   className="footer-link">Changelog</Link>
+          <Link to="/blog"        className="footer-link">Blog</Link>
+          <Link to="/manifesto"   className="footer-link">Manifesto</Link>
+          <Link to="/about"       className="footer-link">About</Link>
+          <Link to="/legal"       className="footer-link">Legal</Link>
           <a
             href="https://topmate.io/m_adhitya/1868094"
             target="_blank"
