@@ -71,6 +71,10 @@ The site uses a custom cinematic animation layer built on top of Framer Motion:
 
 ```
 rewrite-labs/
+├── api/
+│   ├── check-sub.js              # GET /api/check-sub?email=X — cross-app Pro status check
+│   ├── create-subscription.js    # Creates Razorpay bundle subscription server-side
+│   └── razorpay-webhook.js       # Webhook handler — syncs subscription state to Clerk
 ├── src/
 │   ├── components/
 │   │   ├── Navbar.jsx            # Fixed nav with mobile menu
@@ -86,11 +90,14 @@ rewrite-labs/
 │   │   └── changelog.js          # Changelog entries
 │   ├── content/
 │   │   └── posts/                # 8 fully-written SEO article components
+│   ├── hooks/
+│   │   └── useRewritePro.js      # Hook for Rewrite Labs bundle Pro status via Clerk
 │   ├── pages/
 │   │   ├── Home.jsx              # Landing page — hero, problems, tools, OSS, proof
 │   │   ├── Tools.jsx             # Full tool breakdown page
 │   │   ├── OpenSource.jsx        # 7 OSS libraries page
 │   │   ├── Pricing.jsx           # Pricing comparison page
+│   │   ├── Account.jsx           # User account + subscription management
 │   │   ├── Changelog.jsx         # Product changelog
 │   │   ├── Manifesto.jsx         # Philosophy page
 │   │   ├── About.jsx             # Founder + press recognition
@@ -164,4 +171,4 @@ Every tool at Rewrite Labs was built because the founder hit the problem first �
 
 ---
 
-© 2026 Rewrite Labs · All rights reserved.
+© 2026 Rewrite Labs · M Adhitya. All rights reserved.
