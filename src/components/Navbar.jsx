@@ -1,17 +1,20 @@
 import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Menu, X, ExternalLink } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import { SignInButton, UserButton, useUser } from '@clerk/clerk-react';
 
 const NAV_LINKS = [
-  { to: '/tools',      label: 'Tools' },
-  { to: '/blog',       label: 'Blog' },
-  { to: '/manifesto',  label: 'Manifesto' },
-  { to: '/about',      label: 'About' },
-  { to: '/legal',      label: 'Legal' },
+  { to: '/tools',        label: 'Tools' },
+  { to: '/pricing',      label: 'Pricing' },
+  { to: '/open-source',  label: 'Open Source' },
+  { to: '/blog',         label: 'Blog' },
+  { to: '/manifesto',    label: 'Manifesto' },
+  { to: '/about',        label: 'About' },
 ];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const { isSignedIn } = useUser();
 
   const linkClass = ({ isActive }) =>
     isActive ? 'dark-nav-link nav-active' : 'dark-nav-link';
@@ -30,15 +33,13 @@ export default function Navbar() {
               {label}
             </NavLink>
           ))}
-          <a
-            href="https://www.linkedin.com/in/loveadhitya/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-            style={{ textDecoration: 'none' }}
-          >
-            Follow <ExternalLink size={14} />
-          </a>
+          {isSignedIn ? (
+            <UserButton afterSignOutUrl="/" userProfileUrl="/account" />
+          ) : (
+            <SignInButton mode="modal">
+              <button className="btn-primary">Sign in</button>
+            </SignInButton>
+          )}
         </div>
 
         {/* Mobile toggle */}
@@ -64,16 +65,13 @@ export default function Navbar() {
               {label}
             </NavLink>
           ))}
-          <a
-            href="https://www.linkedin.com/in/loveadhitya/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-            style={{ textDecoration: 'none' }}
-            onClick={() => setOpen(false)}
-          >
-            Follow <ExternalLink size={14} />
-          </a>
+          {isSignedIn ? (
+            <UserButton afterSignOutUrl="/" userProfileUrl="/account" />
+          ) : (
+            <SignInButton mode="modal">
+              <button className="btn-primary" onClick={() => setOpen(false)}>Sign in</button>
+            </SignInButton>
+          )}
         </div>
       )}
     </nav>

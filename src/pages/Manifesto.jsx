@@ -47,7 +47,7 @@ const CARDS = [
   {
     tag: '06 — THE FUTURE',
     title: "The lab ships when it's ready. That's the only promise.",
-    body: "No roadmaps posted for engagement. No waitlists to manufacture hype. No announcements fishing for likes. The next tool is being built right now, on a real problem, by one person who refuses to ship something half-done. When it's ready, it'll be here. Until then — the six tools already live are waiting to be useful.",
+    body: "No roadmaps posted for engagement. No waitlists to manufacture hype. No announcements fishing for likes. The next tool is being built right now, on a real problem, by one person who refuses to ship something half-done. When it's ready, it'll be here. Until then — the eight tools already live are waiting to be useful.",
   },
 ];
 
@@ -57,7 +57,7 @@ export default function Manifesto() {
 
       <SEO
         title="The Manifesto — Why These AI Tools Exist"
-        description="Why Rewrite Labs builds AI tools for engineers. Talent is not the bottleneck — the right tooling is. Six specific tools for the friction that costs engineers most."
+        description="Why Rewrite Labs builds AI tools for engineers. Talent is not the bottleneck — the right tooling is. Eight specific tools for the friction that costs engineers most."
         path="/manifesto"
       />
 
@@ -67,7 +67,7 @@ export default function Manifesto() {
           <div className="terminal-prefix small">// THE PHILOSOPHY</div>
           <h1 className="page-hero-title">The Manifesto</h1>
           <p className="page-hero-subtitle">
-            Six tools. One conviction. Here's why this lab exists and what it's actually trying to do.
+            Eight tools. One conviction. Here's why this lab exists and what it's actually trying to do.
           </p>
         </div>
       </section>

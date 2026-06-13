@@ -4,7 +4,7 @@
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-rewritelabs.vercel.app-39FF14?style=for-the-badge)](https://rewritelabs.vercel.app)
 [![Built by M. Adhitya](https://img.shields.io/badge/Built%20by-M.%20Adhitya-0a0a0a?style=for-the-badge)](https://www.linkedin.com/in/loveadhitya/)
-[![8 Tools Live](https://img.shields.io/badge/Tools-8%20Live-39FF14?style=for-the-badge)]()
+[![9 Tools Live](https://img.shields.io/badge/Tools-9%20Live-39FF14?style=for-the-badge)]()
 [![100% Bootstrapped](https://img.shields.io/badge/Funding-Bootstrapped-0a0a0a?style=for-the-badge)]()
 
 ---

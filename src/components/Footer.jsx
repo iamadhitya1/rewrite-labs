@@ -78,6 +78,7 @@ export default function Footer() {
         <div className="footer-col">
           <p className="footer-col-title">Rewrite Labs</p>
           <Link to="/pricing"     className="footer-link">Pricing</Link>
+          <Link to="/account"     className="footer-link">Account</Link>
           <Link to="/open-source" className="footer-link">Open Source</Link>
           <Link to="/changelog"   className="footer-link">Changelog</Link>
           <Link to="/blog"        className="footer-link">Blog</Link>

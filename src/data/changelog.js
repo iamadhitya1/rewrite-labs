@@ -1,5 +1,19 @@
 export const CHANGELOG = [
   {
+    date: '2026-06-07',
+    type: 'release',
+    title: 'Sage, Nura, and Rewrite Labs Pro Bundle launched',
+    items: [
+      'Sage launched — AI nutrition coach. Log meals in plain English, track macros, water, and streaks. Pro: ₹399/month',
+      'Nura launched — AI companion with persistent memory. 6 roles: friend, mentor, therapist, study buddy, sibling, partner. Pro: ₹399/month',
+      'Rewrite Labs Pro Bundle launched — all 8 tools for ₹599/month or ₹3,999/year (₹333/month)',
+      'Founding member pricing locks in forever at time of subscription',
+      'Account page live at /account — shows plan status and links to all tools',
+      'Sign in added to main site — Clerk authentication live on rewritelabs.vercel.app',
+      '7-day money-back guarantee on all plans',
+    ],
+  },
+  {
     date: '2026-05-31',
     type: 'release',
     title: '7 OSS libraries published to npm and PyPI',
@@ -22,6 +36,56 @@ export const CHANGELOG = [
     ],
   },
   {
+    date: '2026-05-20',
+    type: 'release',
+    title: 'DataPulse launched',
+    items: [
+      'Upload CSV or Excel — charts and metrics in seconds',
+      'Free tier: up to 1,000 rows',
+      'Pro: unlimited rows, all chart types, AI-powered insights',
+    ],
+  },
+  {
+    date: '2026-05-15',
+    type: 'release',
+    title: 'Lectura.AI launched',
+    items: [
+      'Live lecture transcription with AI-structured notes',
+      'PDF and DOCX upload — summaries, Q&A, flashcards, quizzes',
+      'Pro: unlimited analyses, audio upload, Markdown export',
+    ],
+  },
+  {
+    date: '2026-05-10',
+    type: 'release',
+    title: 'FocusVision launched',
+    items: [
+      'Real-time webcam-based distraction detection',
+      'Free tier: 25 min/day',
+      'Pro: unlimited sessions, Ghost Mode, 90-day history',
+    ],
+  },
+  {
+    date: '2026-05-05',
+    type: 'release',
+    title: 'ToneFix launched',
+    items: [
+      'Detects 6 tone problems in any message or email',
+      'Free tier: up to 1,000 characters',
+      'Pro: 8,000 characters, audience-aware rewrites (boss, client, HR…)',
+    ],
+  },
+  {
+    date: '2026-05-01',
+    type: 'release',
+    title: 'Unclause launched — first Rewrite Labs tool',
+    items: [
+      'Plain English summary of any contract or agreement',
+      'Risky clause detection flagged HIGH, MEDIUM, or LOW',
+      'Free tier: 2 clauses + 2 Q&As',
+    ],
+  },
+  {
     date: '2026-05-01',
     type: 'content',
     title: '8 blog articles published',
@@ -37,23 +101,14 @@ export const CHANGELOG = [
     ],
   },
   {
-    date: '2025-12-01',
+    date: '2026-01-01',
     type: 'release',
-    title: 'Rewrite OS launched — 100% free',
+    title: 'Rewrite OS launched + The Rewrite book published',
     items: [
-      'Personal operating system for engineers and builders',
-      'Goal, habit, and career trajectory frameworks',
-      'No paywalls — built on the same philosophy that runs the lab',
-    ],
-  },
-  {
-    date: '2025-10-01',
-    type: 'release',
-    title: 'DataPulse launched',
-    items: [
-      'Upload CSV or Excel — charts and metrics in seconds',
-      'Free tier: up to 1,000 rows',
-      'Pro: unlimited rows, all chart types, AI-powered insights',
+      'Rewrite OS — personal operating system for engineers and builders. 100% free.',
+      'Goal, habit, and career trajectory frameworks. No paywalls.',
+      'The Rewrite v1.0 — 70-page manual with 12 real stories of engineers who escaped the default path',
+      'Available on Topmate: topmate.io/m_adhitya/1868094',
     ],
   },
   {
@@ -62,46 +117,6 @@ export const CHANGELOG = [
     title: 'Featured in BeerBiceps SkillHouse',
     items: [
       '"M Adhitya simplifies complex AI topics and shares their human impact with a wide audience."',
-    ],
-  },
-  {
-    date: '2025-08-01',
-    type: 'release',
-    title: 'Lectura.AI launched',
-    items: [
-      'Live lecture transcription with AI-structured notes',
-      'PDF and DOCX upload — summaries, Q&A, flashcards, quizzes',
-      'Pro: unlimited analyses, audio upload, Markdown export',
-    ],
-  },
-  {
-    date: '2025-07-01',
-    type: 'release',
-    title: 'FocusVision launched',
-    items: [
-      'Real-time webcam-based distraction detection',
-      'Free tier: 25 min/day',
-      'Pro: unlimited sessions, Ghost Mode, 90-day history',
-    ],
-  },
-  {
-    date: '2025-06-01',
-    type: 'release',
-    title: 'ToneFix launched',
-    items: [
-      'Detects 6 tone problems in any message or email',
-      'Free tier: up to 1,000 characters',
-      'Pro: 8,000 characters, audience-aware rewrites (boss, client, HR…)',
-    ],
-  },
-  {
-    date: '2025-05-01',
-    type: 'release',
-    title: 'Unclause launched — first Rewrite Labs tool',
-    items: [
-      'Plain English summary of any contract or agreement',
-      'Risky clause detection flagged HIGH, MEDIUM, or LOW',
-      'Free tier: 2 clauses + 2 Q&As',
     ],
   },
 ];

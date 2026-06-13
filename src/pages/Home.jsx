@@ -77,8 +77,8 @@ const HOME_JSON_LD = {
         },
         {
           '@type': 'Question',
-          'name': 'Is the Pro plan ₹199 for all tools or per tool?',
-          'acceptedAnswer': { '@type': 'Answer', 'text': '₹199/month per tool. You only pay for the tools you actually use — no bundle required. Annual plans at ₹1,499/year are also available per tool.' },
+          'name': 'How much does Pro cost?',
+          'acceptedAnswer': { '@type': 'Answer', 'text': 'Individual tools start at ₹199/month. The Rewrite Labs Pro bundle covers all 8 tools at ₹599/month or ₹3,999/year (₹333/month billed annually).' },
         },
       ],
     },
@@ -205,7 +205,7 @@ export default function Home() {
 
       <SEO
         title="Free AI Tools for Engineers & Builders"
-        description="Six free AI tools for engineers — understand any contract, fix your tone before you send, stay focused while you build, and turn data into decisions. Free to start, every tool."
+        description="Eight free AI tools for engineers — understand any contract, fix your tone before you send, stay focused while you build, and turn data into decisions. Free to start, every tool."
         path="/"
         jsonLd={HOME_JSON_LD}
       />
@@ -295,18 +295,13 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 1.05, ease: [0.16, 1, 0.3, 1] }}
           >
             <MagneticButton>
-              <a
-                href="https://tonefix-rwl.vercel.app/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-primary btn-large"
-              >
-                Try ToneFix Free <Zap size={20} />
-              </a>
+              <Link to="/tools" className="btn-primary btn-large" style={{ textDecoration: 'none' }}>
+                Try Any Tool Free <Zap size={20} />
+              </Link>
             </MagneticButton>
             <MagneticButton>
-              <Link to="/tools" className="btn-secondary btn-large" style={{ textDecoration: 'none' }}>
-                See All 8 Tools <ArrowRight size={18} />
+              <Link to="/pricing" className="btn-secondary btn-large" style={{ textDecoration: 'none' }}>
+                See Pro Pricing <ArrowRight size={18} />
               </Link>
             </MagneticButton>
           </motion.div>
@@ -340,6 +335,32 @@ export default function Home() {
 
         </div>
       </section>
+
+      {/* ═══════════════════════════════════════
+          MARQUEE TICKER
+      ═══════════════════════════════════════ */}
+      <div className="marquee-strip" aria-hidden="true">
+        <div className="marquee-track">
+          {[...Array(2)].map((_, pass) =>
+            [
+              { name: 'Unclause',    desc: 'AI Contract Reviewer' },
+              { name: 'Sage',        desc: 'Health & Nutrition Coach' },
+              { name: 'DataPulse',   desc: 'Data Intelligence' },
+              { name: 'ToneFix',     desc: 'AI Tone Fixer' },
+              { name: 'FocusVision', desc: 'AI Focus Tool' },
+              { name: 'Lectura.AI',  desc: 'Read & Retain' },
+              { name: 'Rewrite OS',  desc: 'Execution System' },
+              { name: 'Nura',        desc: 'AI Companion' },
+            ].map((item) => (
+              <span className="marquee-item" key={`${pass}-${item.name}`}>
+                <span className="marquee-dot">✦</span>
+                <span className="marquee-name">{item.name}</span>
+                <span className="marquee-desc">{item.desc}</span>
+              </span>
+            ))
+          )}
+        </div>
+      </div>
 
       {/* ═══════════════════════════════════════
           PROBLEMS STRIP
@@ -543,7 +564,7 @@ export default function Home() {
               {[
                 { numValue: 8,    prefix: '',  suffix: '',  label: 'AI Tools Live',     sub: 'all free to start' },
                 { numValue: 3000, prefix: '',  suffix: '+', label: 'Engineers Reached', sub: 'and growing' },
-                { numValue: 199,  prefix: '₹', suffix: '',  label: 'Pro Starts At',     sub: 'per month' },
+                { numValue: 333,  prefix: '₹', suffix: '',  label: 'All 8 Tools',       sub: 'billed yearly' },
                 { numValue: 1,    prefix: '',  suffix: '',  label: 'Person. Zero VC.',  sub: '100% bootstrapped' },
               ].map((s) => (
                 <motion.div key={s.label} className="proof-stat" variants={cardCinematic}>
@@ -593,6 +614,12 @@ export default function Home() {
               {
                 quote: "Versatile app! Super useful in today's time.",
                 name: "Vaishnavi",
+                context: "about Rewrite Labs",
+                source: "WhatsApp",
+              },
+              {
+                quote: "It already looks bomb as hell. The vibes are good, layout is clean, I can read clearly — 100/10.",
+                name: "Anonymous (requested)",
                 context: "about Rewrite Labs",
                 source: "WhatsApp",
               },
@@ -704,7 +731,7 @@ export default function Home() {
               },
               {
                 q: 'How much do Pro plans cost?',
-                a: 'Most tools are ₹199/month. Sage and Nura are ₹399/month. You only pay for the tools you actually use — no bundle required.',
+                a: 'Individual tools start at ₹199/month. The Rewrite Labs Pro bundle covers all 8 tools at ₹599/month or ₹3,999/year (₹333/month). Pick what works for you.',
               },
               {
                 q: 'Who builds and maintains these tools?',

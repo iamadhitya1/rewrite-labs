@@ -1,8 +1,10 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { ClerkProvider } from '@clerk/clerk-react';
 import Navbar           from './components/Navbar';
 import Footer           from './components/Footer';
 import CursorSpotlight  from './components/CursorSpotlight';
+import CustomCursor     from './components/CustomCursor';
 import Home       from './pages/Home';
 import Tools      from './pages/Tools';
 import OpenSource from './pages/OpenSource';
@@ -11,20 +13,23 @@ import Changelog  from './pages/Changelog';
 import Manifesto  from './pages/Manifesto';
 import About      from './pages/About';
 import Legal      from './pages/Legal';
+import Account    from './pages/Account';
 import Blog       from './pages/Blog';
 import BlogPost   from './pages/BlogPost';
 import './App.css';
 
-// Scroll to top on every route change
+const CLERK_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY;
+
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
   return null;
 }
 
-export default function App() {
+function AppRoutes() {
   return (
-    <BrowserRouter>
+    <>
+      <CustomCursor />
       <CursorSpotlight />
       <ScrollToTop />
       <Navbar />
@@ -35,14 +40,24 @@ export default function App() {
         <Route path="/pricing"      element={<Pricing />} />
         <Route path="/changelog"    element={<Changelog />} />
         <Route path="/manifesto"    element={<Manifesto />} />
-        <Route path="/about"      element={<About />} />
-        <Route path="/legal"      element={<Legal />} />
-        <Route path="/blog"       element={<Blog />} />
-        <Route path="/blog/:slug" element={<BlogPost />} />
-        {/* Catch-all → home */}
-        <Route path="*"           element={<Home />} />
+        <Route path="/about"        element={<About />} />
+        <Route path="/legal"        element={<Legal />} />
+        <Route path="/account"      element={<Account />} />
+        <Route path="/blog"         element={<Blog />} />
+        <Route path="/blog/:slug"   element={<BlogPost />} />
+        <Route path="*"             element={<Home />} />
       </Routes>
       <Footer />
-    </BrowserRouter>
+    </>
+  );
+}
+
+export default function App() {
+  return (
+    <ClerkProvider publishableKey={CLERK_KEY}>
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
+    </ClerkProvider>
   );
 }

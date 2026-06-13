@@ -1,8 +1,11 @@
+import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Clock, Tag } from 'lucide-react';
+import { ArrowRight, Clock, ExternalLink } from 'lucide-react';
 import SEO from '../components/SEO';
 import { BLOG_POSTS } from '../data/blog';
+
+const ALL_CATEGORIES = ['All', ...Array.from(new Set(BLOG_POSTS.map((p) => p.category)))];
 
 const BLOG_JSON_LD = {
   '@context': 'https://schema.org',
@@ -44,6 +47,11 @@ function formatDate(iso) {
 }
 
 export default function Blog() {
+  const [activeCategory, setActiveCategory] = useState('All');
+  const filtered = activeCategory === 'All'
+    ? BLOG_POSTS
+    : BLOG_POSTS.filter((p) => p.category === activeCategory);
+
   return (
     <div className="dark-page">
       <SEO
@@ -75,13 +83,27 @@ export default function Blog() {
       {/* Post Grid */}
       <section className="blog-grid-section">
         <div className="section-container">
+
+          {/* Category filter */}
+          <div className="blog-filter-row">
+            {ALL_CATEGORIES.map((cat) => (
+              <button
+                key={cat}
+                className={`blog-filter-btn${activeCategory === cat ? ' blog-filter-btn--active' : ''}`}
+                onClick={() => setActiveCategory(cat)}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
+
           <motion.div
             className="blog-grid"
             initial="hidden"
             animate="visible"
             variants={stagger}
           >
-            {BLOG_POSTS.map((post) => (
+            {filtered.map((post) => (
               <motion.article key={post.slug} className="blog-card" variants={fadeUp}>
                 <div className="blog-card-top">
                   <span className="blog-category-tag">{post.category}</span>
@@ -99,9 +121,41 @@ export default function Blog() {
                 </div>
               </motion.article>
             ))}
+            {filtered.length === 0 && (
+              <div className="blog-empty">No articles in this category yet.</div>
+            )}
           </motion.div>
         </div>
       </section>
+
+      {/* Dev.to strip */}
+      <motion.section
+        className="devto-strip"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={fadeUp}
+      >
+        <div className="section-container">
+          <div className="devto-inner">
+            <div>
+              <div className="terminal-prefix small">// ALSO ON DEV.TO</div>
+              <p className="devto-body">
+                More articles published on Dev.to — same no-nonsense writing, broader reach.
+              </p>
+            </div>
+            <a
+              href="https://dev.to/iamadhitya"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary"
+              style={{ textDecoration: 'none', flexShrink: 0 }}
+            >
+              <ExternalLink size={15} /> dev.to/iamadhitya
+            </a>
+          </div>
+        </div>
+      </motion.section>
 
     </div>
   );

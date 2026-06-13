@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Linkedin, Code, Cpu, ExternalLink } from 'lucide-react';
+import { Linkedin, Github, Code, Cpu, ExternalLink } from 'lucide-react';
 import SEO from '../components/SEO';
 
 const ABOUT_JSON_LD = {
@@ -10,9 +10,13 @@ const ABOUT_JSON_LD = {
     '@type': 'Person',
     'name': 'M. Adhitya',
     'jobTitle': 'AI Engineer, Published Author & Solo Founder',
-    'description': 'CS Engineer specializing in Autonomous Systems and Generative AI. Solo founder of Rewrite Labs. Built 6 live AI tools. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
+    'description': 'CS Engineer specializing in Autonomous Systems and Generative AI. Solo founder of Rewrite Labs. Built 8 live AI tools. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
     'url': 'https://rewritelabs.vercel.app/about',
-    'sameAs': ['https://www.linkedin.com/in/loveadhitya/'],
+    'sameAs': [
+      'https://www.linkedin.com/in/loveadhitya/',
+      'https://github.com/iamadhitya1',
+      'https://dev.to/iamadhitya',
+    ],
     'worksFor': {
       '@type': 'Organization',
       'name': 'Rewrite Labs',
@@ -47,7 +51,7 @@ export default function About() {
 
       <SEO
         title="About M. Adhitya — Solo Founder of Rewrite Labs"
-        description="M. Adhitya — AI engineer, published author, solo founder. Built 6 live AI tools, reached 3,000+ engineers, bootstrapped from scratch. Featured in BeerBiceps SkillHouse."
+        description="M. Adhitya — AI engineer, published author, solo founder. Built 8 live AI tools, reached 3,000+ engineers, bootstrapped from scratch. Featured in BeerBiceps SkillHouse."
         path="/about"
         jsonLd={ABOUT_JSON_LD}
       />
@@ -58,7 +62,7 @@ export default function About() {
           <div className="terminal-prefix small">// THE FOUNDER</div>
           <h1 className="page-hero-title">About</h1>
           <p className="page-hero-subtitle">
-            One engineer. One lab. Six tools and counting.
+            One engineer. One lab. Eight tools and counting.
           </p>
         </div>
       </section>
@@ -85,7 +89,7 @@ export default function About() {
 
             <p className="founder-bio">
               I build AI tools that solve problems I've lived — not tools built for a pitch deck.
-              Specializing in Autonomous Systems and Generative AI, I shipped 6 live products solo,
+              Specializing in Autonomous Systems and Generative AI, I shipped 8 live products solo,
               wrote a book that reached 3,000+ engineers, and built this lab from scratch with
               no funding and no team.
             </p>
@@ -102,7 +106,7 @@ export default function About() {
 
             <div className="founder-stats">
               <div className="founder-stat">
-                <span className="founder-stat-num">6</span>
+                <span className="founder-stat-num">8</span>
                 <span className="founder-stat-label">Tools Live</span>
               </div>
               <div className="founder-stat">
@@ -115,14 +119,26 @@ export default function About() {
               </div>
             </div>
 
-            <a
-              href="https://www.linkedin.com/in/loveadhitya/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary founder-linkedin"
-            >
-              <Linkedin size={16} /> Connect on LinkedIn
-            </a>
+            <div className="founder-cta-row">
+              <a
+                href="https://www.linkedin.com/in/loveadhitya/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ textDecoration: 'none' }}
+              >
+                <Linkedin size={16} /> Connect on LinkedIn
+              </a>
+              <a
+                href="https://github.com/iamadhitya1"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ textDecoration: 'none' }}
+              >
+                <Github size={16} /> GitHub
+              </a>
+            </div>
           </div>
 
           {/* Photo */}
@@ -199,6 +215,37 @@ export default function About() {
             >
               Get the Book <ExternalLink size={16} />
             </button>
+          </div>
+        </div>
+      </motion.section>
+
+      {/* ── SUPPORT ── */}
+      <motion.section
+        className="support-section"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true }}
+        variants={fadeUp}
+      >
+        <div className="section-container">
+          <div className="support-inner">
+            <div>
+              <div className="terminal-prefix small">// SUPPORT THE LAB</div>
+              <h2 className="support-title">Building 8 live AI apps solo, in college, without permission.</h2>
+              <p className="support-body">
+                If any tool saved you time, fixed a contract, or helped you ship — a coffee goes a long way.
+                Every supporter gets their name in the GitHub profile README.
+              </p>
+            </div>
+            <a
+              href="https://buymeacoffee.com/m_adhitya_"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary bmc-btn"
+              style={{ textDecoration: 'none', flexShrink: 0 }}
+            >
+              ☕ Buy Me a Chai — $5
+            </a>
           </div>
         </div>
       </motion.section>

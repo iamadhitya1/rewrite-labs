@@ -1,13 +1,22 @@
 import { motion } from 'framer-motion';
-import { ExternalLink } from 'lucide-react';
+import { ExternalLink, BookOpen } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { PRODUCTS } from '../data/products';
+import { BLOG_POSTS } from '../data/blog';
 import SEO from '../components/SEO';
+
+// Map each tool name to its most relevant blog post slug
+function getGuideForTool(toolName) {
+  return BLOG_POSTS.find(
+    (p) => p.tool === toolName && p.tool !== 'Rewrite Labs'
+  ) || null;
+}
 
 const TOOLS_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   'name': 'Rewrite Labs — AI Tools for Engineers',
-  'description': 'Six free AI tools that solve the specific problems costing engineers most: wrong contracts, wrong tone, broken focus, unreadable data, and more.',
+  'description': 'Eight free AI tools that solve the specific problems costing engineers most: wrong contracts, wrong tone, broken focus, unreadable data, and more.',
   'url': 'https://rewritelabs.vercel.app/tools',
   'itemListElement': [
     {
@@ -82,6 +91,30 @@ const TOOLS_JSON_LD = {
         'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'INR' },
       },
     },
+    {
+      '@type': 'ListItem', 'position': 7,
+      'item': {
+        '@type': 'SoftwareApplication',
+        'name': 'Sage',
+        'description': 'AI nutrition coach — log meals in plain English, track macros, water, and streaks. AI-generated meal plans with recipes.',
+        'url': 'https://joinsage.vercel.app/',
+        'applicationCategory': 'HealthApplication',
+        'operatingSystem': 'Web Browser',
+        'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'INR', 'description': 'Free tier available. Pro from ₹399/month.' },
+      },
+    },
+    {
+      '@type': 'ListItem', 'position': 8,
+      'item': {
+        '@type': 'SoftwareApplication',
+        'name': 'Nura',
+        'description': 'AI companion with persistent memory — choose your relationship type: friend, mentor, therapist, study buddy, sibling, or partner.',
+        'url': 'https://meetnura.vercel.app/',
+        'applicationCategory': 'SocialNetworkingApplication',
+        'operatingSystem': 'Web Browser',
+        'offers': { '@type': 'Offer', 'price': '0', 'priceCurrency': 'INR', 'description': 'Free tier available. Pro from ₹399/month.' },
+      },
+    },
   ],
 };
 
@@ -106,7 +139,7 @@ export default function Tools() {
 
       <SEO
         title="AI Tools for Engineers — Contract Reader, Tone Fixer, Focus Tracker & More"
-        description="Six AI tools that solve the problems costing engineers most: AI contract reader, email tone fixer, webcam focus tracker, AI study notes, data analyzer. All free to start."
+        description="Eight AI tools that solve the problems costing engineers most: AI contract reader, tone fixer, focus tracker, study notes, data analyzer, nutrition coach, AI companion. All free to start."
         path="/tools"
         jsonLd={TOOLS_JSON_LD}
       />
@@ -117,7 +150,7 @@ export default function Tools() {
           <div className="terminal-prefix small">// THE LAB</div>
           <h1 className="page-hero-title">The Tools</h1>
           <p className="page-hero-subtitle">
-            Six AI tools for real problems. Free to start — Pro when you need more power.
+            Eight AI tools for real problems. Free to start — Pro when you need more power.
           </p>
         </div>
       </section>
@@ -132,43 +165,56 @@ export default function Tools() {
       >
         <div className="section-container">
           <motion.div className="tools-grid" variants={stagger}>
-            {PRODUCTS.map((tool) => (
-              <motion.div key={tool.id} className="tool-card" variants={cardIn}>
+            {PRODUCTS.map((tool) => {
+              const guide = getGuideForTool(tool.name);
+              return (
+                <motion.div key={tool.id} className="tool-card" variants={cardIn}>
 
-                {/* Problem */}
-                <p className="tool-problem">"{tool.problem}"</p>
+                  {/* Problem */}
+                  <p className="tool-problem">"{tool.problem}"</p>
 
-                {/* Identity */}
-                <div className="tool-card-top">
-                  <div>
-                    <div className="tool-tag">{tool.tag}</div>
-                    <div className="tool-name">{tool.name}</div>
+                  {/* Identity */}
+                  <div className="tool-card-top">
+                    <div>
+                      <div className="tool-tag">{tool.tag}</div>
+                      <div className="tool-name">{tool.name}</div>
+                    </div>
+                    {tool.tier === 'freemium'
+                      ? <span className="tool-pro-pill">FREE + PRO {tool.proPrice}</span>
+                      : <span className="tool-free-pill">FREE ✦</span>
+                    }
                   </div>
-                  {tool.tier === 'freemium'
-                    ? <span className="tool-pro-pill">FREE + PRO {tool.proPrice}</span>
-                    : <span className="tool-free-pill">FREE ✦</span>
-                  }
-                </div>
 
-                {/* Features */}
-                <ul className="tool-features">
-                  {tool.features.map((f, j) => (
-                    <li key={j} className="tool-feature-item">{f}</li>
-                  ))}
-                </ul>
+                  {/* Features */}
+                  <ul className="tool-features">
+                    {tool.features.map((f, j) => (
+                      <li key={j} className="tool-feature-item">{f}</li>
+                    ))}
+                  </ul>
 
-                {/* CTA */}
-                <a
-                  href={tool.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="tool-launch"
-                >
-                  Open Tool <ExternalLink size={13} />
-                </a>
+                  {/* CTAs */}
+                  <div className="tool-cta-row">
+                    <a
+                      href={tool.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="tool-launch"
+                    >
+                      Open Tool <ExternalLink size={13} />
+                    </a>
+                    {guide && (
+                      <Link
+                        to={`/blog/${guide.slug}`}
+                        className="tool-guide-link"
+                      >
+                        <BookOpen size={13} /> Read the guide
+                      </Link>
+                    )}
+                  </div>
 
-              </motion.div>
-            ))}
+                </motion.div>
+              );
+            })}
           </motion.div>
 
           {/* Philosophy strip */}

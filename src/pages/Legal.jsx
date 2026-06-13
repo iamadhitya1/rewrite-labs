@@ -35,7 +35,7 @@ export default function Legal() {
             Privacy Policy · Terms &amp; Conditions · Refund Policy · Contact
           </p>
           <p className="legal-meta-note">
-            Operated by <span className="text-accent">Rewrite Labs</span> · Last updated May 2025
+            Operated by <span className="text-accent">Rewrite Labs</span> · Last updated June 2026
           </p>
         </div>
       </section>
@@ -59,7 +59,7 @@ export default function Legal() {
             <Sub>What we collect</Sub>
             <Ul items={[
               'Website analytics — anonymous page-view data via Microsoft Clarity. No personal data is captured at the website level.',
-              'For products with accounts (Unclause, ToneFix, FocusVision, Lectura.AI, DataPulse) — name and email via Clerk (Google or email sign-in). Subscription status is stored as a Razorpay subscription ID in your browser.',
+              'For products with accounts (Unclause, ToneFix, FocusVision, Lectura.AI, DataPulse, Sage, Nura, and rewritelabs.vercel.app) — name and email via Clerk (Google or email sign-in). Subscription status is stored in Clerk account metadata.',
               'Newsletter — operated via LinkedIn. Data is governed by LinkedIn\'s Privacy Policy.',
             ]} />
 
@@ -73,9 +73,9 @@ export default function Legal() {
 
             <Sub>Third-party services</Sub>
             <Ul items={[
-              'Clerk — authentication for Unclause, ToneFix, FocusVision, Lectura.AI, and DataPulse. Governed by Clerk\'s Privacy Policy.',
-              'Razorpay — payment processing for all Pro subscriptions. Governed by Razorpay\'s Privacy Policy.',
-              'Groq — AI inference for ToneFix, Unclause, Lectura.AI, DataPulse, FocusVision, and Rewrite OS. Content is processed transiently per Groq\'s terms.',
+              'Clerk — authentication for all Rewrite Labs products with accounts. Governed by Clerk\'s Privacy Policy.',
+              'Razorpay — payment processing for all Pro subscriptions (individual and bundle). Governed by Razorpay\'s Privacy Policy.',
+              'Groq — AI inference across all Rewrite Labs tools. Content is processed transiently per Groq\'s terms.',
               'Microsoft Clarity — anonymous analytics on this website.',
             ]} />
 
@@ -95,12 +95,13 @@ export default function Legal() {
               'Free tiers are provided as-is with no uptime guarantee.',
             ]} />
 
-            <Sub>Subscriptions (Unclause · ToneFix · FocusVision · Lectura.AI · DataPulse)</Sub>
+            <Sub>Subscriptions</Sub>
             <Ul items={[
-              'Pro plans are billed monthly (₹199/month) or yearly (₹1,499/year) via Razorpay.',
+              'Individual Pro plans — Unclause, ToneFix, FocusVision, Lectura.AI, DataPulse: ₹199/month. Sage, Nura: ₹399/month. Billed via Razorpay.',
+              'Rewrite Labs Pro Bundle — all 8 tools: ₹599/month or ₹3,999/year (₹333/month). Billed via Razorpay on rewritelabs.vercel.app.',
+              'You may purchase either an individual tool plan or the bundle — not both simultaneously for the same tool.',
               'Subscriptions auto-renew. You may cancel at any time; access continues until the end of the current billing period.',
               'Price lock: existing subscribers keep their current price as long as their subscription remains active and uninterrupted, even if we raise prices for new subscribers in the future.',
-              'Individual product legal pages contain product-specific terms.',
             ]} />
 
             <Sub>AI-generated content</Sub>
@@ -122,11 +123,14 @@ export default function Legal() {
 
             <Sub>Eligible products</Sub>
             <Ul items={[
+              'Rewrite Labs Pro Bundle (Monthly and Yearly)',
               'Unclause Pro (Monthly and Yearly)',
               'ToneFix Pro (Monthly and Yearly)',
               'FocusVision Pro (Monthly and Yearly)',
               'Lectura.AI Pro (Monthly and Yearly)',
               'DataPulse Pro (Monthly and Yearly)',
+              'Sage Pro (Monthly and Yearly)',
+              'Nura Pro (Monthly and Yearly)',
               'Any future Pro product launched by Rewrite Labs, unless stated otherwise at launch.',
             ]} />
 
