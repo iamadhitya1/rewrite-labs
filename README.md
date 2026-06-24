@@ -149,7 +149,7 @@ vercel --prod
 
 > *Talent is not the bottleneck. Tooling is.*
 
-Every tool at Rewrite Labs was built because the founder hit the problem first — not because a market gap appeared in a spreadsheet. No tools designed for a pitch deck. No features added to justify a price hike. Just real friction, and the cleanest fix possible.
+Every tool at Rewrite Labs was built because I hit the problem first — not because a market gap appeared in a spreadsheet. No tools designed for a pitch deck. No features added to justify a price hike. Just real friction, and the cleanest fix possible.
 
 **[Read the full manifesto →](https://rewritelabs.vercel.app/manifesto)**
 
@@ -157,7 +157,7 @@ Every tool at Rewrite Labs was built because the founder hit the problem first �
 
 ## The Builder
 
-**M. Adhitya** — CS Engineer · AI Researcher · Published Author · Solo Founder
+**M. Adhitya** — CS Engineer · AI Researcher · Published Author · Builder
 
 - Built 8 live AI tools, solo, 100% bootstrapped
 - Author of *The Rewrite* — reached 3,000+ engineers

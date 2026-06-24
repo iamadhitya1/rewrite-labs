@@ -222,7 +222,7 @@ export default function Tools() {
             {[
               {
                 label: 'Built from Real Problems',
-                body: "Every tool started as something the founder personally needed. That's the only filter that matters here.",
+                body: "Every tool started as something I personally needed. That's the only filter that matters here.",
               },
               {
                 label: 'Free to Start',
@@ -238,6 +238,46 @@ export default function Tools() {
                 <p className="why-free-body">{item.body}</p>
               </div>
             ))}
+          </div>
+
+          {/* Discover strip */}
+          <div style={{
+            marginTop: '64px',
+            padding: '32px 40px',
+            border: '1px solid rgba(255,255,255,0.08)',
+            borderRadius: '12px',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            gap: '24px',
+            flexWrap: 'wrap',
+            background: 'rgba(255,255,255,0.02)',
+          }}>
+            <div>
+              <p style={{ fontSize: '13px', color: 'rgba(255,255,255,0.4)', marginBottom: '4px', letterSpacing: '0.05em', textTransform: 'uppercase' }}>Beyond Rewrite Labs</p>
+              <p style={{ fontSize: '16px', color: 'rgba(255,255,255,0.85)', fontWeight: 500 }}>Looking for tools we didn't build?</p>
+            </div>
+            <Link
+              to="/discover"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px',
+                padding: '10px 22px',
+                border: '1px solid rgba(255,255,255,0.15)',
+                borderRadius: '8px',
+                fontSize: '14px',
+                fontWeight: 500,
+                color: 'rgba(255,255,255,0.85)',
+                textDecoration: 'none',
+                whiteSpace: 'nowrap',
+                transition: 'border-color 0.2s, color 0.2s',
+              }}
+              onMouseEnter={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.4)'; e.currentTarget.style.color = '#fff'; }}
+              onMouseLeave={e => { e.currentTarget.style.borderColor = 'rgba(255,255,255,0.15)'; e.currentTarget.style.color = 'rgba(255,255,255,0.85)'; }}
+            >
+              Browse the AI Ecosystem →
+            </Link>
           </div>
 
         </div>

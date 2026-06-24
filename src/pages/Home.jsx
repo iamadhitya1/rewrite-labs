@@ -33,10 +33,10 @@ const HOME_JSON_LD = {
       'logo': { '@type': 'ImageObject', 'url': 'https://rewritelabs.vercel.app/favicon.png' },
       'email': 'rewritelabshq@gmail.com',
       'description': 'AI-powered tools that remove the specific friction costing engineers most. Free to start.',
-      'founder': {
+      'creator': {
         '@type': 'Person',
         'name': 'M. Adhitya',
-        'jobTitle': 'AI Engineer & Solo Founder',
+        'jobTitle': 'AI Engineer & Builder',
         'sameAs': 'https://www.linkedin.com/in/loveadhitya/',
       },
       'sameAs': [
@@ -465,6 +465,22 @@ export default function Home() {
       </motion.section>
 
       {/* ═══════════════════════════════════════
+          PRICING ANCHOR STRIP
+      ═══════════════════════════════════════ */}
+      <div className="home-pricing-strip">
+        <div className="home-pricing-strip-inner">
+          <span className="home-pricing-strip-text">
+            <span className="home-pricing-strip-accent">Free forever.</span>
+            {' '}Pro when you need it.
+            <span className="home-pricing-strip-price"> ₹199/month per tool · ₹333/month for all 8.</span>
+          </span>
+          <Link to="/pricing" className="home-pricing-strip-link">
+            See plans <ArrowRight size={12} />
+          </Link>
+        </div>
+      </div>
+
+      {/* ═══════════════════════════════════════
           OPEN SOURCE TEASER
       ═══════════════════════════════════════ */}
       <motion.section
@@ -663,7 +679,7 @@ export default function Home() {
               {
                 num: '01',
                 title: 'Built from lived experience',
-                body: 'Every tool exists because the founder hit the problem first. No features built for a pitch deck — just problems, and the cleanest fix possible.',
+                body: 'Every tool exists because I hit the problem first. No features built for a pitch deck — just problems, and the cleanest fix possible.',
               },
               {
                 num: '02',
@@ -693,6 +709,62 @@ export default function Home() {
               </motion.div>
             ))}
           </motion.div>
+        </div>
+      </motion.section>
+
+      {/* ═══════════════════════════════════════
+          FOUNDER SECTION
+      ═══════════════════════════════════════ */}
+      <motion.section
+        className="home-founder-section"
+        initial="hidden"
+        whileInView="visible"
+        viewport={{ once: true, amount: 0.1 }}
+        variants={cinematicFade}
+      >
+        <div className="section-container">
+          <div className="home-founder-inner">
+            <div className="home-founder-img-wrap">
+              <div className="founder-card" style={{ height: 320 }}>
+                <div className="corner-tl" />
+                <div className="corner-br" />
+                <img src="/founder.jpeg" alt="M. Adhitya — Rewrite Labs" className="founder-img" />
+              </div>
+            </div>
+            <div className="home-founder-content">
+              <div className="terminal-prefix small">// THE BUILDER</div>
+              <RevealText className="section-title">
+                Built by an engineer.<br />For engineers.
+              </RevealText>
+              <p className="home-founder-bio">
+                M. Adhitya — CS student at IITRAM, running Rewrite Labs personal studio. Every tool here exists
+                because I hit the problem first. No VC, no team, no pitch deck — just real friction,
+                removed one tool at a time.
+              </p>
+              <div className="home-founder-stats">
+                {[
+                  { num: '8', label: 'Tools live' },
+                  { num: '1', label: 'Builder' },
+                  { num: '₹0', label: 'VC raised' },
+                  { num: '100%', label: 'Bootstrapped' },
+                ].map((s) => (
+                  <div key={s.label} className="home-founder-stat">
+                    <span className="home-founder-stat-num">{s.num}</span>
+                    <span className="home-founder-stat-label">{s.label}</span>
+                  </div>
+                ))}
+              </div>
+              <a
+                href="https://www.linkedin.com/in/loveadhitya/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ textDecoration: 'none', alignSelf: 'flex-start' }}
+              >
+                <ExternalLink size={14} /> Connect on LinkedIn
+              </a>
+            </div>
+          </div>
         </div>
       </motion.section>
 
@@ -735,7 +807,7 @@ export default function Home() {
               },
               {
                 q: 'Who builds and maintains these tools?',
-                a: 'M. Adhitya — one CS engineer, solo, bootstrapped. No VC, no team. Every tool exists because the founder hit the problem first.',
+                a: 'M. Adhitya — one CS engineer, solo, bootstrapped. No VC, no team. Every tool exists because I hit the problem first.',
               },
             ].map((item) => (
               <motion.div key={item.q} className="home-faq-item" variants={cardCinematic}>

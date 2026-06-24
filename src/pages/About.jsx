@@ -9,8 +9,8 @@ const ABOUT_JSON_LD = {
   'mainEntity': {
     '@type': 'Person',
     'name': 'M. Adhitya',
-    'jobTitle': 'AI Engineer, Published Author & Solo Founder',
-    'description': 'CS Engineer specializing in Autonomous Systems and Generative AI. Solo founder of Rewrite Labs. Built 8 live AI tools. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
+    'jobTitle': 'AI Engineer & Published Author',
+    'description': 'CS Engineer specializing in Autonomous Systems and Generative AI. Runs Rewrite Labs, a personal studio. Built 8 live AI tools. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
     'url': 'https://rewritelabs.vercel.app/about',
     'sameAs': [
       'https://www.linkedin.com/in/loveadhitya/',
@@ -50,8 +50,8 @@ export default function About() {
     <div className="dark-page">
 
       <SEO
-        title="About M. Adhitya — Solo Founder of Rewrite Labs"
-        description="M. Adhitya — AI engineer, published author, solo founder. Built 8 live AI tools, reached 3,000+ engineers, bootstrapped from scratch. Featured in BeerBiceps SkillHouse."
+        title="About M. Adhitya — AI Engineer & Builder at Rewrite Labs"
+        description="M. Adhitya — AI engineer, published author. Built 8 live AI tools, reached 3,000+ engineers, runs Rewrite Labs personal studio. Featured in BeerBiceps SkillHouse."
         path="/about"
         jsonLd={ABOUT_JSON_LD}
       />
@@ -59,7 +59,7 @@ export default function About() {
       {/* ── PAGE HEADER ── */}
       <section className="page-header-section">
         <div className="section-container">
-          <div className="terminal-prefix small">// THE FOUNDER</div>
+          <div className="terminal-prefix small">// THE BUILDER</div>
           <h1 className="page-hero-title">About</h1>
           <p className="page-hero-subtitle">
             One engineer. One lab. Eight tools and counting.
@@ -82,7 +82,7 @@ export default function About() {
             <div className="terminal-prefix small">// M. ADHITYA</div>
             <h2 className="section-title">M. Adhitya</h2>
             <div className="founder-tags">
-              {['CS Engineer', 'AI Researcher', 'Published Author', 'Solo Founder'].map((tag) => (
+              {['CS Engineer', 'AI Researcher', 'Published Author', 'Builder'].map((tag) => (
                 <span key={tag} className="founder-tag">{tag}</span>
               ))}
             </div>
@@ -144,7 +144,7 @@ export default function About() {
           {/* Photo */}
           <div className="founder-image-wrapper">
             <div className="founder-card">
-              <img src="/founder.png" alt="M. Adhitya" className="founder-img" />
+              <img src="/founder.jpeg" alt="M. Adhitya" className="founder-img" />
               <div className="corner-tl" />
               <div className="corner-br" />
             </div>

@@ -32,7 +32,7 @@ const CARDS = [
   {
     tag: '03 — THE BUILD',
     title: "One rule: only build what you've lived.",
-    body: "Every tool at Rewrite Labs started as a problem the founder hit personally — not a market gap identified in a spreadsheet. That's the only filter. If it wasn't a real, recurring frustration, it doesn't get built. No tools designed for a pitch deck. No features added to justify a price hike. Just the problem, and the cleanest fix possible.",
+    body: "Every tool at Rewrite Labs started as a problem I hit personally — not a market gap identified in a spreadsheet. That's the only filter. If it wasn't a real, recurring frustration, it doesn't get built. No tools designed for a pitch deck. No features added to justify a price hike. Just the problem, and the cleanest fix possible.",
   },
   {
     tag: '04 — THE BET ON AI',

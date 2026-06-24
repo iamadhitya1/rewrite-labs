@@ -1,0 +1,50 @@
+# Rewrite Labs
+
+> Rewrite Labs is a personal studio run by M. Adhitya. It builds free AI tools for engineers and developers. No VC funding. Bootstrapped. Based in Ahmedabad, India.
+
+## Products
+
+Eight AI tools — all free to start, no credit card required:
+
+- **Unclause** (https://unclause.vercel.app) — AI contract reviewer. Analyzes employment agreements, NDAs, and vendor contracts in plain English. Highlights risky clauses.
+- **ToneFix** (https://tonefix.vercel.app) — AI tone fixer. Rewrites messages so they land the right way before you send them.
+- **FocusVision** — AI focus tracker. Uses your webcam to detect distraction and keep you accountable while you work.
+- **Lectura.AI** (https://lectura-ai.vercel.app) — AI study and retention tool. Upload a research paper or long document and get structured summaries, flashcards, and quizzes.
+- **DataPulse** (https://datapulse-deploy.vercel.app) — AI data analysis. Upload a CSV and get insights, charts, and answers without writing code or using Excel.
+- **Rewrite OS** (https://rewriteos-deploy.vercel.app) — AI execution system. Tracks goals, habits, and daily priorities so the gap between intention and output closes.
+- **Sage** (https://joinsage.vercel.app) — AI health and nutrition coach. Tracks diet, macros, and body health with conversational input. Built on Groq + Supabase.
+- **Nura** (https://meetnura.vercel.app) — AI companion. Provides support, mentorship, and conversation for engineers who need someone to talk to.
+
+Pro bundle: all 8 tools for ₹599/month or ₹3,999/year.
+
+## Open Source Libraries
+
+Seven MIT-licensed libraries extracted from the tools above:
+
+- **react-premium-gate** (npm) — Razorpay paywall components + usePro hook + Vercel serverless templates
+- **react-macro-rings** (npm) — Animated SVG nutrition/macro progress rings, extracted from Sage
+- **react-toast-native** (npm) — Lightweight zero-dependency toast notifications (4 types)
+- **groq-chain** (PyPI) — Python Groq LLM chaining with .step() builder, no LangChain dependency
+- **fraud-shield** (PyPI) — Pip-installable fraud detection, Random Forest, 94% balanced accuracy
+- **llm-router** (PyPI) — Routes prompts to cheapest LLM by complexity and cost (Groq/OpenAI/Anthropic)
+- **react-offline-first** (GitHub) — React + Vite offline-first template with IndexedDB + service worker + sync
+
+## Builder
+
+**M. Adhitya** — solo builder, bootstrapped, no VC.
+- Portfolio: https://iamadhitya.vercel.app
+- GitHub: https://github.com/iamadhitya1
+- LinkedIn: https://www.linkedin.com/in/loveadhitya/
+
+## Stats
+
+- 8 AI tools live, all free to start
+- 7 open source libraries published
+- 3,000+ engineers reached
+- 100% bootstrapped
+
+## Contact
+
+- Email: rewritelabshq@gmail.com
+- Twitter/X: https://twitter.com/rewritelabshq
+- Website: https://rewritelabs.vercel.app
