@@ -2,9 +2,11 @@ import { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { SignInButton, UserButton, useUser } from '@clerk/clerk-react';
+import Logo from './Logo';
 
 const NAV_LINKS = [
   { to: '/tools',        label: 'Tools' },
+  { to: '/discover',     label: 'Discover' },
   { to: '/pricing',      label: 'Pricing' },
   { to: '/open-source',  label: 'Open Source' },
   { to: '/blog',         label: 'Blog' },
@@ -12,9 +14,27 @@ const NAV_LINKS = [
   { to: '/about',        label: 'About' },
 ];
 
+// Isolated component so useUser() is never called outside a ClerkProvider
+function ClerkAuthWidget({ mobile, onClose }) {
+  const { isSignedIn } = useUser();
+  if (isSignedIn) return <UserButton afterSignOutUrl="/" userProfileUrl="/account" />;
+  return (
+    <SignInButton mode="modal">
+      <button
+        className={mobile ? 'btn-primary' : 'btn-secondary'}
+        style={!mobile ? { padding: '10px 18px', fontSize: '14px', minHeight: '40px' } : undefined}
+        onClick={onClose}
+      >
+        Sign in
+      </button>
+    </SignInButton>
+  );
+}
+
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const { isSignedIn } = useUser();
+  // During react-snap prerender navigator.webdriver = true — skip Clerk widgets
+  const isPrerender = typeof navigator !== 'undefined' && navigator.webdriver;
 
   const linkClass = ({ isActive }) =>
     isActive ? 'dark-nav-link nav-active' : 'dark-nav-link';
@@ -23,7 +43,7 @@ export default function Navbar() {
     <nav className="dark-header">
       <div className="dark-header-content">
         <Link to="/" className="dark-logo" style={{ textDecoration: 'none', color: 'inherit' }}>
-          Rewrite Labs
+          <Logo />
         </Link>
 
         {/* Desktop */}
@@ -33,13 +53,10 @@ export default function Navbar() {
               {label}
             </NavLink>
           ))}
-          {isSignedIn ? (
-            <UserButton afterSignOutUrl="/" userProfileUrl="/account" />
-          ) : (
-            <SignInButton mode="modal">
-              <button className="btn-primary">Sign in</button>
-            </SignInButton>
-          )}
+          <Link to="/tools" className="btn-primary navbar-cta" style={{ textDecoration: 'none' }}>
+            Try free →
+          </Link>
+          {!isPrerender && <ClerkAuthWidget />}
         </div>
 
         {/* Mobile toggle */}
@@ -65,13 +82,7 @@ export default function Navbar() {
               {label}
             </NavLink>
           ))}
-          {isSignedIn ? (
-            <UserButton afterSignOutUrl="/" userProfileUrl="/account" />
-          ) : (
-            <SignInButton mode="modal">
-              <button className="btn-primary" onClick={() => setOpen(false)}>Sign in</button>
-            </SignInButton>
-          )}
+          {!isPrerender && <ClerkAuthWidget mobile onClose={() => setOpen(false)} />}
         </div>
       )}
     </nav>

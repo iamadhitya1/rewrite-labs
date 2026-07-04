@@ -2,5 +2,24 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+# AI crawlers — read llms.txt for structured info about this site
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 # Sitemap
 Sitemap: https://rewritelabs.vercel.app/sitemap.xml
+
+# LLM-readable summary
+# llms.txt: https://rewritelabs.vercel.app/llms.txt

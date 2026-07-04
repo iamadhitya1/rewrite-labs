@@ -6,9 +6,36 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "postbuild": "react-snap",
     "build:vercel": "vite build && node scripts/build-vercel.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
+  },
+  "reactSnap": {
+    "source": "dist",
+    "minifyHtml": false,
+    "puppeteerArgs": ["--no-sandbox", "--disable-setuid-sandbox"],
+    "skipThirdPartyRequests": true,
+    "renderAfterTime": 2500,
+    "routes": [
+      "/",
+      "/tools",
+      "/about",
+      "/pricing",
+      "/open-source",
+      "/manifesto",
+      "/blog",
+      "/changelog",
+      "/discover",
+      "/blog/understand-employment-contract",
+      "/blog/passive-aggressive-work-emails",
+      "/blog/analyze-csv-without-excel",
+      "/blog/free-ai-tools-engineers-2025",
+      "/blog/stay-focused-working-from-home",
+      "/blog/free-ai-tools-engineering-students-india",
+      "/blog/how-to-read-research-paper-retain",
+      "/blog/freelance-contract-checklist"
+    ]
   },
   "dependencies": {
     "@clerk/backend": "^3.5.0",
@@ -30,6 +57,7 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.24",
     "globals": "^16.5.0",
+    "react-snap": "^1.23.0",
     "vite": "^7.2.4"
   }
 }

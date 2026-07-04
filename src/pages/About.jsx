@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Linkedin, Github, Code, Cpu, ExternalLink } from 'lucide-react';
+import { Linkedin, Github, Instagram, Code, Cpu, ExternalLink } from 'lucide-react';
 import SEO from '../components/SEO';
 
 const ABOUT_JSON_LD = {
@@ -8,14 +8,27 @@ const ABOUT_JSON_LD = {
   'url': 'https://rewritelabs.vercel.app/about',
   'mainEntity': {
     '@type': 'Person',
+    '@id': 'https://rewritelabs.vercel.app/#person',
     'name': 'M. Adhitya',
-    'jobTitle': 'AI Engineer & Published Author',
-    'description': 'CS Engineer specializing in Autonomous Systems and Generative AI. Runs Rewrite Labs, a personal studio. Built 8 live AI tools. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
+    'alternateName': ['Adhitya', 'M Adhitya', 'Muthu Adithya'],
+    'jobTitle': 'AI Engineer & Builder',
+    'description': 'M. Adhitya is a software engineer and the founder of Rewrite Labs — a personal studio, not a company or startup. CS Engineer specializing in Autonomous Systems and Generative AI. Built 8 live AI SaaS tools solo, bootstrapped, no VC. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
     'url': 'https://rewritelabs.vercel.app/about',
+    'image': {
+      '@type': 'ImageObject',
+      'url': 'https://rewritelabs.vercel.app/founder.jpeg',
+      'width': 800,
+      'height': 800,
+      'caption': 'M. Adhitya — Founder of Rewrite Labs',
+    },
     'sameAs': [
       'https://www.linkedin.com/in/loveadhitya/',
       'https://github.com/iamadhitya1',
+      'https://www.instagram.com/iamadhitya1/',
       'https://dev.to/iamadhitya',
+      'https://medium.com/@m_adhitya_',
+      'https://twitter.com/rewritelabshq',
+      'https://rewritelabs.vercel.app',
     ],
     'worksFor': {
       '@type': 'Organization',
@@ -23,8 +36,8 @@ const ABOUT_JSON_LD = {
       'url': 'https://rewritelabs.vercel.app',
     },
     'knowsAbout': [
-      'Generative AI', 'Autonomous Systems', 'React', 'Node.js',
-      'AI Product Development', 'SaaS', 'Razorpay', 'Clerk Authentication',
+      'Artificial Intelligence', 'Generative AI', 'Autonomous Systems',
+      'React', 'Node.js', 'AI Product Development', 'SaaS', 'Large Language Models',
     ],
     'award': 'Featured in BeerBiceps SkillHouse — Creators who explain AI in easy language',
   },
@@ -89,9 +102,9 @@ export default function About() {
 
             <p className="founder-bio">
               I build AI tools that solve problems I've lived — not tools built for a pitch deck.
-              Specializing in Autonomous Systems and Generative AI, I shipped 8 live products solo,
-              wrote a book that reached 3,000+ engineers, and built this lab from scratch with
-              no funding and no team.
+              Rewrite Labs is my personal studio, not a company or startup. Specializing in Autonomous
+              Systems and Generative AI, I shipped 8 live products solo, wrote a book that reached
+              3,000+ engineers, and built this from scratch with no funding and no team.
             </p>
 
             <p className="founder-sub-bio">
@@ -137,6 +150,15 @@ export default function About() {
                 style={{ textDecoration: 'none' }}
               >
                 <Github size={16} /> GitHub
+              </a>
+              <a
+                href="https://www.instagram.com/iamadhitya1/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-secondary"
+                style={{ textDecoration: 'none' }}
+              >
+                <Instagram size={16} /> Instagram
               </a>
             </div>
           </div>

@@ -16,9 +16,12 @@ import Legal      from './pages/Legal';
 import Account    from './pages/Account';
 import Blog       from './pages/Blog';
 import BlogPost   from './pages/BlogPost';
+import Discover   from './pages/Discover';
 import './App.css';
 
 const CLERK_KEY = import.meta.env.VITE_CLERK_PUBLISHABLE_KEY;
+// During react-snap prerender, navigator.webdriver is true — skip Clerk to avoid auth errors
+const isPrerender = typeof navigator !== 'undefined' && navigator.webdriver;
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -45,6 +48,7 @@ function AppRoutes() {
         <Route path="/account"      element={<Account />} />
         <Route path="/blog"         element={<Blog />} />
         <Route path="/blog/:slug"   element={<BlogPost />} />
+        <Route path="/discover"     element={<Discover />} />
         <Route path="*"             element={<Home />} />
       </Routes>
       <Footer />
@@ -53,6 +57,13 @@ function AppRoutes() {
 }
 
 export default function App() {
+  if (isPrerender) {
+    return (
+      <BrowserRouter>
+        <AppRoutes />
+      </BrowserRouter>
+    );
+  }
   return (
     <ClerkProvider publishableKey={CLERK_KEY}>
       <BrowserRouter>

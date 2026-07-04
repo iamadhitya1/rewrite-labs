@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Linkedin, Github, BookOpen, Code2 } from 'lucide-react';
+import { Linkedin, Github, Instagram, BookOpen, Code2 } from 'lucide-react';
 import { PRODUCTS } from '../data/products';
 
 export default function Footer() {
@@ -30,6 +30,14 @@ export default function Footer() {
               className="footer-link footer-social"
             >
               <Github size={15} /> GitHub
+            </a>
+            <a
+              href="https://www.instagram.com/iamadhitya1/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="footer-link footer-social"
+            >
+              <Instagram size={15} /> Instagram
             </a>
             <a
               href="https://dev.to/iamadhitya"
@@ -94,7 +102,7 @@ export default function Footer() {
             The Book
           </a>
           <a
-            href="https://www.linkedin.com/newsletters/7409533765632421888/"
+            href="https://adhitya.beehiiv.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="footer-link"

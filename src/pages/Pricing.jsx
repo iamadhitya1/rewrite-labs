@@ -115,7 +115,6 @@ function UpgradeButton({ billing, user }) {
 }
 
 export default function Pricing() {
-  const { user } = useUser();
   const [billing, setBilling] = useState('yearly');
   const tierData = BILLING[billing];
   const didJustPay = new URLSearchParams(window.location.search).get('success') === 'true';
