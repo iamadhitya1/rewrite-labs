@@ -27,7 +27,6 @@ const ABOUT_JSON_LD = {
       'https://www.instagram.com/iamadhitya1/',
       'https://dev.to/iamadhitya',
       'https://medium.com/@m_adhitya_',
-      'https://twitter.com/rewritelabshq',
       'https://rewritelabs.vercel.app',
     ],
     'worksFor': {

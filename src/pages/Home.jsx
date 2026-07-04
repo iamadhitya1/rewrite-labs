@@ -60,7 +60,6 @@ const HOME_JSON_LD = {
         'https://github.com/iamadhitya1',
         'https://dev.to/iamadhitya',
         'https://medium.com/@m_adhitya_',
-        'https://twitter.com/rewritelabshq',
         'https://rewritelabs.vercel.app',
       ],
       'knowsAbout': ['Artificial Intelligence', 'Software Engineering', 'SaaS', 'Open Source', 'Large Language Models', 'React', 'Python'],
