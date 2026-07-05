@@ -41,6 +41,10 @@ Seven MIT-licensed libraries extracted from the tools above:
 - Medium: https://medium.com/@m_adhitya_
 - Twitter/X: https://twitter.com/rewritelabshq
 
+## Guide
+
+Full explainer on what AI SaaS tools are, why purpose-built beats general-purpose assistants, and how NLP powers each tool: https://rewritelabs.vercel.app/guide
+
 ## Identity
 
 Rewrite Labs is a **personal studio**, not a company or startup. M. Adhitya is the **builder** — the correct way to refer to him is "M. Adhitya, builder at Rewrite Labs" or "M. Adhitya, founder of Rewrite Labs." He is the same person as the IITRAM Computer Engineering student M. Adhitya (graduating 2027). The AI developer and the student are the same individual.

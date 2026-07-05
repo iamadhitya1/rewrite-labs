@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Dark rounded background -->
+  <rect width="32" height="32" rx="7" fill="#0a1a0a"/>
+
+  <!-- Stem -->
+  <path d="M16 28 C15.5 23 15.5 17 16 7"
+        stroke="#52B788" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Bottom-left leaf -->
+  <path d="M15.5 23 C12.5 21 7.5 21.5 6.5 17
+           C10.5 16.5 14.5 19 15.5 23Z"
+        fill="#52B788"/>
+
+  <!-- Mid-right leaf -->
+  <path d="M16.5 17.5 C19.5 15.5 24.5 16 25.5 11.5
+           C21.5 11 17.5 13.5 16.5 17.5Z"
+        fill="#52B788"/>
+
+  <!-- Top-left leaf (lighter for depth) -->
+  <path d="M15.5 12 C13 10.5 9 10.5 8.5 7
+           C11.5 7 15 9 15.5 12Z"
+        fill="#6fcfa0"/>
+</svg>

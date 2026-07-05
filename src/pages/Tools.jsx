@@ -175,9 +175,12 @@ export default function Tools() {
 
                   {/* Identity */}
                   <div className="tool-card-top">
-                    <div>
-                      <div className="tool-tag">{tool.tag}</div>
-                      <div className="tool-name">{tool.name}</div>
+                    <div className="tool-name-row">
+                      {tool.icon && <img src={tool.icon} alt="" className="tool-icon" />}
+                      <div>
+                        <div className="tool-tag">{tool.tag}</div>
+                        <div className="tool-name">{tool.name}</div>
+                      </div>
                     </div>
                     {tool.tier === 'freemium'
                       ? <span className="tool-pro-pill">FREE + PRO {tool.proPrice}</span>

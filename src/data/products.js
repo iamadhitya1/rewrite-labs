@@ -7,6 +7,7 @@ export const PRODUCTS = [
   {
     id: 'unclause',
     name: 'Unclause',
+    icon: '/icons/unclause.svg',
     tag: 'Legal AI',
     tagline: "Understand what you're signing before you sign it.",
     problem: "You sign contracts without reading them — and hope for the best.",
@@ -23,6 +24,7 @@ export const PRODUCTS = [
   {
     id: 'tonefix',
     name: 'ToneFix',
+    icon: '/icons/tonefix.svg',
     tag: 'Writing AI',
     tagline: 'Fix your tone before you hit send.',
     problem: "You write professionally — but your tone always lands slightly wrong.",
@@ -39,6 +41,7 @@ export const PRODUCTS = [
   {
     id: 'focusvision',
     name: 'FocusVision',
+    icon: '/icons/focusvision.svg',
     tag: 'Productivity AI',
     tagline: 'Real-time distraction detection so you actually ship.',
     problem: "You have the ideas. You just can't focus long enough to ship them.",
@@ -55,6 +58,7 @@ export const PRODUCTS = [
   {
     id: 'lectura',
     name: 'Lectura.AI',
+    icon: '/icons/lectura.svg',
     tag: 'Learning AI',
     tagline: 'Read less. Retain more.',
     problem: "You read a lot but retain almost nothing.",
@@ -71,6 +75,7 @@ export const PRODUCTS = [
   {
     id: 'datapulse',
     name: 'DataPulse',
+    icon: '/icons/datapulse.svg',
     tag: 'Data Analytics',
     tagline: 'Upload data. Get answers.',
     problem: "You have the data. You just can't make sense of it fast.",
@@ -87,6 +92,7 @@ export const PRODUCTS = [
   {
     id: 'rewriteos',
     name: 'Rewrite OS',
+    icon: '/icons/rewriteos.svg',
     tag: 'Life OS',
     tagline: 'Stop being scattered. Start operating with intention.',
     problem: "Your habits, goals, and systems are scattered everywhere.",
@@ -103,6 +109,7 @@ export const PRODUCTS = [
   {
     id: 'sage',
     name: 'Sage',
+    icon: '/icons/sage.svg',
     tag: 'Nutrition AI',
     tagline: 'Log what you eat in plain English. Let AI handle the macros.',
     problem: "You know you should eat better — but tracking macros is tedious and you quit after two days.",
@@ -119,6 +126,7 @@ export const PRODUCTS = [
   {
     id: 'nura',
     name: 'Nura',
+    icon: '/icons/nura.svg',
     tag: 'AI Companion',
     tagline: 'An AI that remembers you, listens without judgement, and shows up every day.',
     problem: "You need someone to talk to — a mentor, a study buddy, someone to vent to. But access is expensive, unavailable, or too vulnerable.",

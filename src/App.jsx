@@ -11,6 +11,7 @@ import OpenSource from './pages/OpenSource';
 import Pricing    from './pages/Pricing';
 import Changelog  from './pages/Changelog';
 import Manifesto  from './pages/Manifesto';
+import Guide      from './pages/Guide';
 import About      from './pages/About';
 import Legal      from './pages/Legal';
 import Account    from './pages/Account';
@@ -43,6 +44,7 @@ function AppRoutes() {
         <Route path="/pricing"      element={<Pricing />} />
         <Route path="/changelog"    element={<Changelog />} />
         <Route path="/manifesto"    element={<Manifesto />} />
+        <Route path="/guide"        element={<Guide />} />
         <Route path="/about"        element={<About />} />
         <Route path="/legal"        element={<Legal />} />
         <Route path="/account"      element={<Account />} />
