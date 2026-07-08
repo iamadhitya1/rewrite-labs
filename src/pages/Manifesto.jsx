@@ -59,6 +59,15 @@ export default function Manifesto() {
         title="The Manifesto — Why These AI Tools Exist"
         description="Why Rewrite Labs builds AI tools for engineers. Talent is not the bottleneck — the right tooling is. Eight specific tools for the friction that costs engineers most."
         path="/manifesto"
+        jsonLd={{
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: 'Talent Is Not the Bottleneck — The Manifesto',
+          description: 'Why Rewrite Labs builds AI tools for engineers. Talent is not the bottleneck — the right tooling is.',
+          author: { '@type': 'Person', name: 'M. Adhitya', url: 'https://rewritelabs.vercel.app/about' },
+          publisher: { '@type': 'Organization', name: 'Rewrite Labs', url: 'https://rewritelabs.vercel.app' },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': 'https://rewritelabs.vercel.app/manifesto' },
+        }}
       />
 
       {/* ── PAGE HEADER ── */}

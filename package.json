@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "postbuild": "react-snap",
-    "build:vercel": "vite build && node scripts/build-vercel.mjs",
+    "build:vercel": "vite build && react-snap && node scripts/build-vercel.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

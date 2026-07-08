@@ -19,6 +19,27 @@ const cardIn = {
 const reactLibs   = LIBRARIES.filter((l) => l.lang === 'react');
 const pythonLibs  = LIBRARIES.filter((l) => l.lang === 'python');
 
+const OSS_JSON_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: 'Rewrite Labs Open Source Libraries',
+  description: '7 MIT-licensed open source libraries by M. Adhitya — React components and Python packages published on npm and PyPI.',
+  itemListElement: LIBRARIES.map((lib, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    item: {
+      '@type': 'SoftwareSourceCode',
+      name: lib.name,
+      description: lib.tagline,
+      codeRepository: lib.github,
+      programmingLanguage: lib.lang === 'react' ? 'JavaScript' : 'Python',
+      license: 'https://opensource.org/licenses/MIT',
+      author: { '@type': 'Person', name: 'M. Adhitya', url: 'https://rewritelabs.vercel.app/about' },
+      ...(lib.registry ? { downloadUrl: lib.registry } : {}),
+    },
+  })),
+};
+
 export default function OpenSource() {
   return (
     <div className="dark-page">
@@ -27,6 +48,7 @@ export default function OpenSource() {
         title="Open Source Libraries — Rewrite Labs"
         description="7 open source libraries by M. Adhitya — React components and Python packages. Free to use, MIT licensed, published on npm and PyPI."
         path="/open-source"
+        jsonLd={OSS_JSON_LD}
       />
 
       {/* ── PAGE HEADER ── */}

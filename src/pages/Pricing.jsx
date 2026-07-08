@@ -114,8 +114,26 @@ function UpgradeButton({ billing, user }) {
   );
 }
 
-export default function Pricing() {
+// Isolated so useUser()/SignInButton (Clerk) is never called outside a ClerkProvider
+function UpgradeButtonGate({ billing }) {
   const { user } = useUser();
+  return <UpgradeButton billing={billing} user={user} />;
+}
+
+// Static fallback for react-snap prerendering — same visible text, no Clerk dependency
+function UpgradeButtonStatic({ billing }) {
+  const tierData = BILLING[billing];
+  return (
+    <button className="pricing-cta-btn pricing-cta-btn--highlight">
+      Unlock All 8 Tools — {tierData.price}{tierData.period} <ArrowRight size={15} />
+    </button>
+  );
+}
+
+// During react-snap prerender navigator.webdriver = true — skip Clerk widgets
+const isPrerender = typeof navigator !== 'undefined' && navigator.webdriver;
+
+export default function Pricing() {
   const [billing, setBilling] = useState('yearly');
   const tierData = BILLING[billing];
   const didJustPay = new URLSearchParams(window.location.search).get('success') === 'true';
@@ -210,7 +228,7 @@ export default function Pricing() {
               </div>
             </div>
 
-            <UpgradeButton billing={billing} user={user} />
+            {isPrerender ? <UpgradeButtonStatic billing={billing} /> : <UpgradeButtonGate billing={billing} />}
           </div>
 
           {/* Who this is for */}
