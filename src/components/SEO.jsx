@@ -16,9 +16,11 @@ export default function SEO({
   image,
   jsonLd,
 }) {
-  const fullTitle = title
-    ? `${title} | ${SITE_NAME}`
-    : `${SITE_NAME} — Free AI Tools for Engineers & Builders`;
+  const fullTitle = !title
+    ? `${SITE_NAME} — Free AI Tools for Engineers & Builders`
+    : title.includes(SITE_NAME)
+      ? title
+      : `${title} | ${SITE_NAME}`;
 
   const url = `${DOMAIN}${path}`;
   const img = image || FALLBACK_OG;

@@ -57,7 +57,19 @@ const FAQS = [
   { q: 'What payment methods?',           a: 'UPI, debit/credit cards, net banking via Razorpay. All Indian payment methods supported.' },
 ];
 
+function loadRazorpayScript() {
+  return new Promise((resolve, reject) => {
+    if (window.Razorpay) return resolve();
+    const script = document.createElement('script');
+    script.src = 'https://checkout.razorpay.com/v1/checkout.js';
+    script.onload = resolve;
+    script.onerror = () => reject(new Error('Failed to load Razorpay checkout script'));
+    document.body.appendChild(script);
+  });
+}
+
 async function openRazorpayCheckout({ planId, userId, userEmail, billing }) {
+  await loadRazorpayScript();
   const res = await fetch('/api/create-subscription', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },

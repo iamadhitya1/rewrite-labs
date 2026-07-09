@@ -1,6 +1,11 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /backup/
+Disallow: /logs/
+Disallow: /private/
+Disallow: /config/
+Disallow: /tmp/
 
 # AI crawlers — read llms.txt for structured info about this site
 User-agent: GPTBot

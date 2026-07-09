@@ -15,31 +15,39 @@ const TOOLS = [
   { name: 'Rewrite OS',  url: 'https://rewriteos-rwl.vercel.app/' },
 ];
 
-export default function Account() {
+// During react-snap prerender navigator.webdriver = true — skip Clerk widgets
+const isPrerender = typeof navigator !== 'undefined' && navigator.webdriver;
+
+function SignedOutAccount() {
+  return (
+    <div className="dark-page">
+      <SEO title="Account — Rewrite Labs" description="Sign in to manage your Rewrite Labs account." path="/account" />
+      <section className="page-header-section">
+        <div className="section-container" style={{ textAlign: 'center' }}>
+          <div className="terminal-prefix small">// ACCOUNT</div>
+          <h1 className="page-hero-title">Sign in to continue</h1>
+          <p className="page-hero-subtitle">Access your account, subscription, and all 8 tools.</p>
+          <div style={{ marginTop: '32px' }}>
+            {!isPrerender && (
+              <SignInButton mode="modal">
+                <button className="btn-primary">Sign in</button>
+              </SignInButton>
+            )}
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+// Isolated so useUser() is never called outside a ClerkProvider
+function AccountGate() {
   const { user, isLoaded } = useUser();
   const { isPro, plan } = useRewritePro();
 
   if (!isLoaded) return null;
 
-  if (!user) {
-    return (
-      <div className="dark-page">
-        <SEO title="Account — Rewrite Labs" description="Sign in to manage your Rewrite Labs account." path="/account" />
-        <section className="page-header-section">
-          <div className="section-container" style={{ textAlign: 'center' }}>
-            <div className="terminal-prefix small">// ACCOUNT</div>
-            <h1 className="page-hero-title">Sign in to continue</h1>
-            <p className="page-hero-subtitle">Access your account, subscription, and all 8 tools.</p>
-            <div style={{ marginTop: '32px' }}>
-              <SignInButton mode="modal">
-                <button className="btn-primary">Sign in</button>
-              </SignInButton>
-            </div>
-          </div>
-        </section>
-      </div>
-    );
-  }
+  if (!user) return <SignedOutAccount />;
 
   return (
     <div className="dark-page">
@@ -116,4 +124,9 @@ export default function Account() {
       </section>
     </div>
   );
+}
+
+export default function Account() {
+  if (isPrerender) return <SignedOutAccount />;
+  return <AccountGate />;
 }

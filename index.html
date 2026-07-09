@@ -8,14 +8,21 @@
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="O8GX_bTzG_bNXRqlXic9fTHJyArulWLlr5FYW91E3xU" />
 
-    <!-- Fonts -->
+    <!-- Fonts (loaded non-blocking; noscript fallback covers JS-disabled cases) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" />
+    </noscript>
 
-    <!-- ── Default SEO (overridden per-page by react-helmet-async) ── -->
-    <title>Rewrite Labs — Free AI Tools for Engineers & Builders</title>
-    <meta name="description" content="Rewrite Labs is M. Adhitya's personal studio — eight free AI tools for engineers. Not a company or startup. Built solo, bootstrapped, no VC." />
+    <!-- Title and description meta are set per-page by react-helmet-async, see src/components/SEO.jsx.
+         Intentionally omitted here — a static default here caused duplicate tags on every prerendered page. -->
     <meta name="keywords" content="ai, artificial intelligence, saas, tool, free AI tools for engineers, AI SaaS tools, generative AI tools, natural language processing tools, large language model tools, AI software as a service, AI contract reader, AI tone checker, AI focus tracker, AI study tool, AI data analysis, Rewrite Labs, M Adhitya, Adhitya, AI productivity tools India, AI tools India, react open source, python open source, fraud-shield, groq-chain, llm-router, react-premium-gate" />
     <meta name="author" content="M. Adhitya" />
     <meta name="robots" content="index, follow" />
@@ -43,7 +50,6 @@
   </head>
   <body>
     <div id="root"></div>
-    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

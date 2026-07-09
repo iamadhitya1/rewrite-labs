@@ -165,7 +165,15 @@ export default function About() {
           {/* Photo */}
           <div className="founder-image-wrapper">
             <div className="founder-card">
-              <img src="/founder.jpeg" alt="M. Adhitya" className="founder-img" />
+              <img
+                src="/founder.jpeg"
+                alt="M. Adhitya"
+                className="founder-img"
+                width="900"
+                height="900"
+                fetchPriority="high"
+                decoding="async"
+              />
               <div className="corner-tl" />
               <div className="corner-br" />
             </div>
