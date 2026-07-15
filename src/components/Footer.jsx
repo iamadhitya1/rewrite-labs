@@ -94,6 +94,12 @@ export default function Footer() {
           <Link to="/about"       className="footer-link">About</Link>
           <Link to="/legal"       className="footer-link">Legal</Link>
           <a
+            href="mailto:rewritelabshq@gmail.com?subject=Rewrite%20Labs%20Support"
+            className="footer-link"
+          >
+            Contact / Support
+          </a>
+          <a
             href="https://topmate.io/m_adhitya/1868094"
             target="_blank"
             rel="noopener noreferrer"
