@@ -3,7 +3,7 @@
 **AI tools for the problems costing engineers the most.**
 
 [![Live Site](https://img.shields.io/badge/Live%20Site-rewritelabs.vercel.app-39FF14?style=for-the-badge)](https://rewritelabs.vercel.app)
-[![Built by M. Adhitya](https://img.shields.io/badge/Built%20by-M.%20Adhitya-0a0a0a?style=for-the-badge)](https://www.linkedin.com/in/loveadhitya/)
+[![Built by M. Adhitya](https://img.shields.io/badge/Built%20by-M.%20Adhitya-0a0a0a?style=for-the-badge)](https://www.linkedin.com/in/iamadhitya/)
 [![9 Tools Live](https://img.shields.io/badge/Tools-9%20Live-39FF14?style=for-the-badge)]()
 [![100% Bootstrapped](https://img.shields.io/badge/Funding-Bootstrapped-0a0a0a?style=for-the-badge)]()
 
@@ -164,7 +164,7 @@ Every tool at Rewrite Labs was built because I hit the problem first — not bec
 - Microsoft Certified AI Engineer
 - Featured in BeerBiceps SkillHouse
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-M.%20Adhitya-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/loveadhitya/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-M.%20Adhitya-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/iamadhitya/)
 [![Dev.to](https://img.shields.io/badge/Dev.to-iamadhitya-0A0A0A?style=flat-square&logo=devdotto)](https://dev.to/iamadhitya)
 [![Medium](https://img.shields.io/badge/Medium-m__adhitya__-12100E?style=flat-square&logo=medium)](https://medium.com/@m_adhitya_)
 [![Rewrite Labs](https://img.shields.io/badge/Site-rewritelabs.vercel.app-39FF14?style=flat-square)](https://rewritelabs.vercel.app)

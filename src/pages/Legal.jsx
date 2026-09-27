@@ -152,7 +152,7 @@ export default function Legal() {
               <p><strong style={{ color: 'var(--text-primary)' }}>Rewrite Labs</strong></p>
               <p>Email: <a href="mailto:rewritelabshq@gmail.com" className="legal-link-accent">rewritelabshq@gmail.com</a></p>
               <p>WhatsApp: <a href="https://wa.me/918356047757" target="_blank" rel="noopener noreferrer" className="legal-link-accent">+91 83560 47757</a></p>
-              <p>LinkedIn: <a href="https://www.linkedin.com/in/loveadhitya/" target="_blank" rel="noopener noreferrer" className="legal-link-accent">linkedin.com/in/loveadhitya</a></p>
+              <p>LinkedIn: <a href="https://www.linkedin.com/in/iamadhitya/" target="_blank" rel="noopener noreferrer" className="legal-link-accent">linkedin.com/in/iamadhitya</a></p>
               <p style={{ marginTop: '12px', fontSize: '13px', color: 'var(--text-muted)' }}>Response time: within 2 business days</p>
             </div>
           </Section>

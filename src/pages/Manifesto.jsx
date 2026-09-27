@@ -173,7 +173,7 @@ export default function Manifesto() {
             Follow on LinkedIn to see what comes next.
           </p>
           <a
-            href="https://www.linkedin.com/in/loveadhitya/"
+            href="https://www.linkedin.com/in/iamadhitya/"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary btn-large"

@@ -35,7 +35,7 @@ const HOME_JSON_LD = {
       'description': 'Rewrite Labs is M. Adhitya\'s personal studio — AI tools that remove the specific friction costing engineers most. Not a company or startup. Free to start.',
       'founder': { '@id': 'https://rewritelabs.vercel.app/#person' },
       'sameAs': [
-        'https://www.linkedin.com/in/loveadhitya/',
+        'https://www.linkedin.com/in/iamadhitya/',
         'https://github.com/iamadhitya1',
       ],
     },
@@ -56,7 +56,7 @@ const HOME_JSON_LD = {
       },
       'email': 'muthuadithya999@gmail.com',
       'sameAs': [
-        'https://www.linkedin.com/in/loveadhitya/',
+        'https://www.linkedin.com/in/iamadhitya/',
         'https://github.com/iamadhitya1',
         'https://dev.to/iamadhitya',
         'https://medium.com/@m_adhitya_',
@@ -825,7 +825,7 @@ export default function Home() {
                 ))}
               </div>
               <a
-                href="https://www.linkedin.com/in/loveadhitya/"
+                href="https://www.linkedin.com/in/iamadhitya/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary"
@@ -962,7 +962,7 @@ export default function Home() {
           </p>
           <div className="newsletter-cta-row">
             <a
-              href="https://www.linkedin.com/in/loveadhitya/"
+              href="https://www.linkedin.com/in/iamadhitya/"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-primary btn-large"

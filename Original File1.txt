@@ -191,7 +191,7 @@ const Home = () => {
           <p className="footer-text">© 2026 Rewrite Labs. All Systems Nominal.</p>
           <div className="footer-links">
             <a 
-              href="https://www.linkedin.com/in/loveadhitya/" 
+              href="https://www.linkedin.com/in/iamadhitya/" 
               target="_blank" 
               rel="noopener noreferrer"
               className="footer-link"

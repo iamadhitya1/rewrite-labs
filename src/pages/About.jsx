@@ -22,7 +22,7 @@ const ABOUT_JSON_LD = {
       'caption': 'M. Adhitya — Founder of Rewrite Labs',
     },
     'sameAs': [
-      'https://www.linkedin.com/in/loveadhitya/',
+      'https://www.linkedin.com/in/iamadhitya/',
       'https://github.com/iamadhitya1',
       'https://www.instagram.com/iamadhitya1/',
       'https://dev.to/iamadhitya',
@@ -133,7 +133,7 @@ export default function About() {
 
             <div className="founder-cta-row">
               <a
-                href="https://www.linkedin.com/in/loveadhitya/"
+                href="https://www.linkedin.com/in/iamadhitya/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary"

@@ -53,7 +53,7 @@ export default function BlogPost() {
     author: {
       '@type': 'Person',
       name: 'M. Adhitya',
-      url: 'https://www.linkedin.com/in/loveadhitya/',
+      url: 'https://www.linkedin.com/in/iamadhitya/',
     },
     publisher: {
       '@type': 'Organization',

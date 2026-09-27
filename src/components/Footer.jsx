@@ -16,7 +16,7 @@ export default function Footer() {
           <p className="footer-free-note">Free to start · Pro when you're ready</p>
           <div className="footer-socials">
             <a
-              href="https://www.linkedin.com/in/loveadhitya/"
+              href="https://www.linkedin.com/in/iamadhitya/"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-link footer-social"

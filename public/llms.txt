@@ -36,7 +36,7 @@ Seven MIT-licensed libraries extracted from the tools above:
 - Website: https://rewritelabs.vercel.app
 - Portfolio: https://iamadhitya.vercel.app
 - GitHub: https://github.com/iamadhitya1
-- LinkedIn: https://www.linkedin.com/in/loveadhitya/
+- LinkedIn: https://www.linkedin.com/in/iamadhitya/
 - Dev.to: https://dev.to/iamadhitya
 - Medium: https://medium.com/@m_adhitya_
 - Twitter/X: https://twitter.com/rewritelabshq
