@@ -45,14 +45,14 @@ const HOME_JSON_LD = {
       'name': 'M. Adhitya',
       'alternateName': ['Adhitya', 'M Adhitya', 'Muthu Adithya'],
       'jobTitle': 'AI Engineer & Builder',
-      'description': 'M. Adhitya is a software engineer and the founder of Rewrite Labs, specialising in building open-source AI libraries and SaaS tools. He ships AI tools for engineers and publishes at the intersection of engineering, AI, and human psychology.',
+      'description': 'M. Adhitya is a software engineer and the builder behind Rewrite Labs, specialising in building open-source AI libraries and SaaS tools. He ships AI tools for engineers and publishes at the intersection of engineering, AI, and human psychology.',
       'url': 'https://rewritelabs.vercel.app',
       'image': {
         '@type': 'ImageObject',
         'url': 'https://rewritelabs.vercel.app/founder.jpeg',
         'width': 800,
         'height': 800,
-        'caption': 'M. Adhitya — Founder of Rewrite Labs',
+        'caption': 'M. Adhitya — Builder Behind Rewrite Labs',
       },
       'email': 'muthuadithya999@gmail.com',
       'sameAs': [
@@ -334,10 +334,6 @@ export default function Home() {
             animate={{ opacity: 1 }}
             transition={{ duration: 1, delay: 1.3 }}
           >
-            <span className="hero-trust-item">
-              <span className="hero-trust-num">3,000+</span> engineers
-            </span>
-            <span className="hero-trust-sep">·</span>
             <span className="hero-trust-item">
               <span className="hero-trust-num">8</span> tools live
             </span>
@@ -650,7 +646,7 @@ export default function Home() {
             <motion.div className="proof-stats" variants={staggerMed}>
               {[
                 { numValue: 8,    prefix: '',  suffix: '',  label: 'AI Tools Live',     sub: 'all free to start' },
-                { numValue: 3000, prefix: '',  suffix: '+', label: 'Engineers Reached', sub: 'and growing' },
+                { numValue: 7,    prefix: '',  suffix: '',  label: 'Open Source Libs',  sub: 'MIT licensed' },
                 { numValue: 333,  prefix: '₹', suffix: '',  label: 'All 8 Tools',       sub: 'billed yearly' },
                 { numValue: 1,    prefix: '',  suffix: '',  label: 'Person. Zero VC.',  sub: '100% bootstrapped' },
               ].map((s) => (

@@ -53,7 +53,6 @@ Rewrite Labs is a **personal studio**, not a company or startup. M. Adhitya is t
 
 - 8 AI SaaS tools live, all free to start
 - 7 open source libraries published
-- 3,000+ engineers reached
 - 100% bootstrapped, zero VC
 
 ## Contact

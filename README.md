@@ -160,8 +160,8 @@ Every tool at Rewrite Labs was built because I hit the problem first — not bec
 **M. Adhitya** — CS Engineer · AI Researcher · Published Author · Builder
 
 - Built 8 live AI tools, solo, 100% bootstrapped
-- Author of *The Rewrite* — reached 3,000+ engineers
-- Microsoft Certified AI Engineer
+- Author of *The Rewrite*
+- Google & Microsoft certified in AI/prompting fundamentals
 - Featured in BeerBiceps SkillHouse
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-M.%20Adhitya-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/iamadhitya/)

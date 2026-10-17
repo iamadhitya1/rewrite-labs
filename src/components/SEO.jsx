@@ -6,8 +6,7 @@ import { Helmet } from 'react-helmet-async';
 
 const DOMAIN     = 'https://rewritelabs.vercel.app';
 const SITE_NAME  = 'Rewrite Labs';
-const OG_IMAGE   = `${DOMAIN}/og.png`;          // 1200×630 brand image (add to /public)
-const FALLBACK_OG = 'https://customer-assets.emergentagent.com/job_254b1444-d0b6-48a8-b887-8c886b299ed3/artifacts/y7djocrd_cover_book.png';
+const OG_IMAGE   = `${DOMAIN}/og.png`;          // 1200×630 brand banner
 
 export default function SEO({
   title,
@@ -23,7 +22,7 @@ export default function SEO({
       : `${title} | ${SITE_NAME}`;
 
   const url = `${DOMAIN}${path}`;
-  const img = image || FALLBACK_OG;
+  const img = image || OG_IMAGE;
 
   return (
     <Helmet>

@@ -12,14 +12,14 @@ const ABOUT_JSON_LD = {
     'name': 'M. Adhitya',
     'alternateName': ['Adhitya', 'M Adhitya', 'Muthu Adithya'],
     'jobTitle': 'AI Engineer & Builder',
-    'description': 'M. Adhitya is a software engineer and the founder of Rewrite Labs — a personal studio, not a company or startup. CS Engineer specializing in Autonomous Systems and Generative AI. Built 8 live AI SaaS tools solo, bootstrapped, no VC. Published author whose book reached 3,000+ engineers. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
+    'description': 'M. Adhitya is a software engineer and the builder behind Rewrite Labs — a personal studio, not a company or startup. CS Engineer specializing in Generative AI. Built 8 live AI SaaS tools solo, bootstrapped, no VC. Published author. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
     'url': 'https://rewritelabs.vercel.app/about',
     'image': {
       '@type': 'ImageObject',
       'url': 'https://rewritelabs.vercel.app/founder.jpeg',
       'width': 800,
       'height': 800,
-      'caption': 'M. Adhitya — Founder of Rewrite Labs',
+      'caption': 'M. Adhitya — Builder Behind Rewrite Labs',
     },
     'sameAs': [
       'https://www.linkedin.com/in/iamadhitya/',
@@ -28,6 +28,7 @@ const ABOUT_JSON_LD = {
       'https://dev.to/iamadhitya',
       'https://medium.com/@m_adhitya_',
       'https://rewritelabs.vercel.app',
+      'https://iamadhitya.vercel.app',
     ],
     'worksFor': {
       '@type': 'Organization',
@@ -35,8 +36,9 @@ const ABOUT_JSON_LD = {
       'url': 'https://rewritelabs.vercel.app',
     },
     'knowsAbout': [
-      'Artificial Intelligence', 'Generative AI', 'Autonomous Systems',
+      'Artificial Intelligence', 'Generative AI',
       'React', 'Node.js', 'AI Product Development', 'SaaS', 'Large Language Models',
+      'Python', 'Open Source Software', 'LLM Integration', 'Computer Vision',
     ],
     'award': 'Featured in BeerBiceps SkillHouse — Creators who explain AI in easy language',
   },
@@ -63,7 +65,7 @@ export default function About() {
 
       <SEO
         title="About M. Adhitya — AI Engineer & Builder at Rewrite Labs"
-        description="M. Adhitya — AI engineer, published author. Built 8 live AI tools, reached 3,000+ engineers, runs Rewrite Labs personal studio. Featured in BeerBiceps SkillHouse."
+        description="M. Adhitya — AI engineer, published author. Built 8 live AI tools, runs Rewrite Labs personal studio. Featured in BeerBiceps SkillHouse."
         path="/about"
         jsonLd={ABOUT_JSON_LD}
       />
@@ -101,9 +103,9 @@ export default function About() {
 
             <p className="founder-bio">
               I build AI tools that solve problems I've lived — not tools built for a pitch deck.
-              Rewrite Labs is my personal studio, not a company or startup. Specializing in Autonomous
-              Systems and Generative AI, I shipped 8 live products solo, wrote a book that reached
-              3,000+ engineers, and built this from scratch with no funding and no team.
+              Rewrite Labs is my personal studio, not a company or startup. Specializing in
+              Generative AI, I shipped 8 live products solo, wrote a book, and built this from
+              scratch with no funding and no team.
             </p>
 
             <p className="founder-sub-bio">
@@ -122,8 +124,8 @@ export default function About() {
                 <span className="founder-stat-label">Tools Live</span>
               </div>
               <div className="founder-stat">
-                <span className="founder-stat-num">3K+</span>
-                <span className="founder-stat-label">Engineers Reached</span>
+                <span className="founder-stat-num">7</span>
+                <span className="founder-stat-label">OSS Libraries</span>
               </div>
               <div className="founder-stat">
                 <span className="founder-stat-num">1</span>
