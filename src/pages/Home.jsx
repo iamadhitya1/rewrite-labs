@@ -58,6 +58,7 @@ const HOME_JSON_LD = {
       'sameAs': [
         'https://www.linkedin.com/in/iamadhitya/',
         'https://github.com/iamadhitya1',
+        'https://iamadhitya.vercel.app',
         'https://dev.to/iamadhitya',
         'https://medium.com/@m_adhitya_',
         'https://rewritelabs.vercel.app',
