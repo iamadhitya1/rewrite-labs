@@ -624,25 +624,6 @@ export default function Home() {
         <div className="section-container">
           <div className="proof-inner">
 
-            <div className="proof-quote-block">
-              <div className="terminal-prefix small">// PRESS & RECOGNITION</div>
-              <blockquote className="proof-quote">
-                "M Adhitya simplifies complex AI topics and shares their human impact with a wide audience."
-              </blockquote>
-              <div className="proof-quote-meta">
-                <span className="proof-source">BeerBiceps SkillHouse</span>
-                <span className="proof-source-sep">·</span>
-                <a
-                  href="https://www.beerbicepsskillhouse.in/post/creators-who-explain-ai-in-easy-language"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="proof-source-link"
-                >
-                  Read the feature <ExternalLink size={11} />
-                </a>
-              </div>
-            </div>
-
             <motion.div className="proof-stats" variants={staggerMed}>
               {[
                 { numValue: 8,    prefix: '',  suffix: '',  label: 'AI Tools Live',     sub: 'all free to start' },

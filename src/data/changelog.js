@@ -111,12 +111,4 @@ export const CHANGELOG = [
       'Available on Topmate: topmate.io/m_adhitya/1868094',
     ],
   },
-  {
-    date: '2025-09-01',
-    type: 'press',
-    title: 'Featured in BeerBiceps SkillHouse',
-    items: [
-      '"M Adhitya simplifies complex AI topics and shares their human impact with a wide audience."',
-    ],
-  },
 ];

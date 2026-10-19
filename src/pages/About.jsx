@@ -12,7 +12,7 @@ const ABOUT_JSON_LD = {
     'name': 'M. Adhitya',
     'alternateName': ['Adhitya', 'M Adhitya', 'Muthu Adithya'],
     'jobTitle': 'AI Engineer & Builder',
-    'description': 'M. Adhitya is a software engineer and the builder behind Rewrite Labs — a personal studio, not a company or startup. CS Engineer specializing in Generative AI. Built 8 live AI SaaS tools solo, bootstrapped, no VC. Published author. Microsoft Certified. Featured in BeerBiceps SkillHouse.',
+    'description': 'M. Adhitya is a software engineer and the builder behind Rewrite Labs — a personal studio, not a company or startup. CS Engineer specializing in Generative AI. Built 8 live AI SaaS tools solo, bootstrapped, no VC. Published author. Microsoft Certified.',
     'url': 'https://rewritelabs.vercel.app/about',
     'image': {
       '@type': 'ImageObject',
@@ -40,7 +40,6 @@ const ABOUT_JSON_LD = {
       'React', 'Node.js', 'AI Product Development', 'SaaS', 'Large Language Models',
       'Python', 'Open Source Software', 'LLM Integration', 'Computer Vision',
     ],
-    'award': 'Featured in BeerBiceps SkillHouse — Creators who explain AI in easy language',
   },
 };
 
@@ -54,18 +53,13 @@ const stagger = {
   visible: { transition: { staggerChildren: 0.08 } },
 };
 
-const cardIn = {
-  hidden:  { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.45 } },
-};
-
 export default function About() {
   return (
     <div className="dark-page">
 
       <SEO
         title="About M. Adhitya — AI Engineer & Builder at Rewrite Labs"
-        description="M. Adhitya — AI engineer, published author. Built 8 live AI tools, runs Rewrite Labs personal studio. Featured in BeerBiceps SkillHouse."
+        description="M. Adhitya — AI engineer, published author. Built 8 live AI tools, runs Rewrite Labs personal studio."
         path="/about"
         jsonLd={ABOUT_JSON_LD}
       />
@@ -181,41 +175,6 @@ export default function About() {
             </div>
           </div>
 
-        </div>
-      </motion.section>
-
-      {/* ── RECOGNITION ── */}
-      <motion.section
-        className="recognition-section"
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-        variants={fadeUp}
-      >
-        <div className="section-container">
-          <div className="section-header">
-            <div className="terminal-prefix small">// PRESS & RECOGNITION</div>
-            <h2 className="section-title">Featured In</h2>
-          </div>
-          <div className="recognition-grid">
-            <motion.div className="recognition-card" variants={cardIn} whileHover={{ scale: 1.02 }}>
-              <p className="recognition-source">BeerBiceps SkillHouse</p>
-              <blockquote className="recognition-quote">
-                "M Adhitya simplifies complex AI topics and shares their human impact with a wide audience."
-              </blockquote>
-              <div className="recognition-meta">
-                <span className="recognition-date">September 2025</span>
-                <a
-                  href="https://www.beerbicepsskillhouse.in/post/creators-who-explain-ai-in-easy-language"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="recognition-link"
-                >
-                  Read the feature <ExternalLink size={13} />
-                </a>
-              </div>
-            </motion.div>
-          </div>
         </div>
       </motion.section>
 
