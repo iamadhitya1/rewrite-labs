@@ -171,3 +171,66 @@ Every tool at Rewrite Labs was built because I hit the problem first — not bec
 ---
 
 © 2026 Rewrite Labs · M Adhitya. All rights reserved.
+
+---
+
+## Set up on a new laptop
+
+Install [Git](https://git-scm.com) and [Node.js 22](https://nodejs.org). Then:
+
+```powershell
+git clone https://github.com/iamadhitya1/rewrite-labs.git rewrite-labs
+```
+
+```powershell
+cd rewrite-labs
+```
+
+```powershell
+npm ci
+```
+
+### Keys
+
+Create `.env.local` in the project folder. Never commit it. Add the same values in the Vercel
+project under Settings, Environment Variables.
+
+| Name | Where to get it |
+|---|---|
+| `VITE_CLERK_PUBLISHABLE_KEY` | Clerk dashboard, API keys |
+| `CLERK_SECRET_KEY` | Clerk dashboard, API keys (server only) |
+| `VITE_RAZORPAY_KEY_ID` | Razorpay dashboard, API keys (public key id) |
+| `RAZORPAY_KEY_SECRET` | Razorpay dashboard, API keys (server only) |
+| `RAZORPAY_WEBHOOK_SECRET` | Razorpay dashboard, Webhooks |
+| `VITE_RAZORPAY_PRO_MONTHLY_PLAN_ID` | Razorpay dashboard, Subscription plans |
+| `VITE_RAZORPAY_PRO_YEARLY_PLAN_ID` | Razorpay dashboard, Subscription plans |
+
+### Run, test and deploy
+
+```powershell
+npm run dev
+```
+
+`npm run dev` serves the frontend only. The functions in `api/` run on Vercel (or with `npx vercel dev`).
+
+Deploy. Link the project once. The build script then writes a separate deploy folder:
+
+```powershell
+npx vercel link --project rewritelabs
+```
+
+```powershell
+npm run build:vercel
+```
+
+```powershell
+cd ../rewrite-labs-deploy
+```
+
+```powershell
+npx vercel --prod
+```
+
+## Licence
+
+All rights reserved. See [LICENSE](LICENSE).
